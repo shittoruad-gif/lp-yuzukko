@@ -2,903 +2,715 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>介護スタッフ募集｜グループホームゆずっこ向島（尾道市向島町・未経験OK・週2日から）</title>
-<meta name="description" content="尾道市向島町のグループホームゆずっこ向島で、介護スタッフを募集しています。未経験・無資格から始められ、パートは週2日から相談できます。見学だけでも歓迎です。">
+<title>介護スタッフ募集｜グループホームゆずっこ向島（尾道市向島町）見学・相談受付中</title>
+<meta name="description" content="尾道市向島町のグループホームゆずっこ向島で、介護スタッフを募集しています。未経験・無資格OK、パートは週2日から。まずは見学・相談からどうぞ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@500;700;900&family=Montserrat:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Oswald:wght@500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --teal:#5a9a4a;
-  --teal-deep:#3f7a34;
-  --teal-dark:#2c5226;
-  --teal-pale:#edf5e3;
-  --sand:#fbf5e6;
-  --sand-deep:#f0e6cc;
-  --coral:#f39a2e;
-  --coral-deep:#e77b12;
-  --line:#e3ddd1;
-  --text:#3d3a35;
-  --text-soft:#8c857a;
-  --white:#fff;
+  --yuzu:#ffe12e; --yuzu-d:#f5c800; --ink:#1b1b18; --paper:#fffdf4; --cream:#fff6cf;
+  --leaf:#3e8e3a; --leaf-d:#2c6a29; --line:#e9e2c6; --mute:#6b675a;
+  --en:'Oswald',sans-serif; --hand:'Klee One',cursive;
 }
-*{margin:0;padding:0;box-sizing:border-box;}
-body{
-  font-family:'Noto Sans JP',sans-serif;
-  color:var(--text);
-  background:var(--white);
-  line-height:1.85;
-  font-size:16px;
-  overflow-x:hidden;
-}
-img,svg,iframe{max-width:100%;display:block;}
-.wrap{max-width:680px;margin:0 auto;padding:0 20px;}
-.en{font-family:'Montserrat',sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:'Zen Kaku Gothic New',sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;font-weight:500;overflow-x:hidden;font-feature-settings:"palt"}
+img{max-width:100%;display:block}
+a{color:inherit}
+.p{display:inline-block}
+.nw{white-space:nowrap}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.pad{padding:96px 0}
+.en{font-family:var(--en);letter-spacing:.06em}
+.eyebrow{font-family:var(--en);font-weight:700;letter-spacing:.24em;font-size:13px;display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--yuzu);box-shadow:inset 0 0 0 2px var(--ink)}
+.h2{font-weight:900;font-size:clamp(28px,6.4vw,46px);line-height:1.35;letter-spacing:.02em;margin:14px 0 18px}
+.h2 .mk{background:linear-gradient(transparent 62%,var(--yuzu) 62%)}
+.lead{color:#3c3a32;font-size:15.5px;max-width:640px}
 
-/* ===== header ===== */
-.header{
-  position:sticky;top:0;z-index:100;
-  background:rgba(255,255,255,.94);
-  backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);
-}
-.header-in{
-  max-width:680px;margin:0 auto;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:10px 16px;
-}
-.logo{display:flex;flex-direction:column;line-height:1.3;}
-.logo b{
-  font-family:'Montserrat',sans-serif;
-  font-size:15px;font-weight:600;color:var(--teal-dark);letter-spacing:.06em;
-}
-.logo b,.header-cta{white-space:nowrap;}
-@media(max-width:360px){.header-in{padding:10px 10px;gap:6px;}.logo{min-width:0;}.logo b{font-size:12px;letter-spacing:0;}.logo small{font-size:9px;letter-spacing:0;}.header-cta{padding:8px 10px;font-size:12px;gap:4px;}.header-cta svg{display:none;}}
-.logo b span{color:var(--coral);}
-.logo small{font-size:10px;color:var(--text-soft);letter-spacing:.14em;}
-.header-cta{
-  display:flex;align-items:center;gap:7px;
-  background:var(--coral);color:#fff;
-  padding:9px 15px;border-radius:999px;
-  text-decoration:none;font-weight:700;font-size:13px;
-  box-shadow:0 3px 10px rgba(243,154,46,.4);
-  letter-spacing:.03em;
-}
-.header-cta svg{width:15px;height:15px;}
+/* ---------- header ---------- */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;transition:background .3s,box-shadow .3s}
+.hd.on{background:rgba(255,253,244,.94);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.hd-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.hd-logo img{height:34px;width:auto}
+.hd-logo span{font-weight:900;font-size:13px;line-height:1.3}
+.hd-logo small{display:block;font-weight:500;font-size:10.5px;color:var(--mute)}
+.btn-s{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:900;font-size:13.5px;padding:10px 16px;border-radius:99px;white-space:nowrap}
+.btn-s i{width:8px;height:8px;border-radius:50%;background:var(--yuzu);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
 
-/* ===== hero ===== */
-.hero{
-  position:relative;
-  background:url("images/hero_hashi_umi_仮.jpg") center 40%/cover no-repeat;
-}
-.hero::before{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(251,245,230,.30) 0%,rgba(251,245,230,.55) 46%,rgba(251,245,230,.88) 78%,var(--sand) 100%);
-}
-.hero-in{
-  position:relative;z-index:2;
-  max-width:680px;margin:0 auto;
-  padding:44px 20px 30px;
-  text-align:center;
-}
-.hero-eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  background:rgba(255,255,255,.92);
-  color:var(--teal-deep);
-  font-weight:700;font-size:12.5px;
-  padding:7px 18px;border-radius:999px;
-  letter-spacing:.1em;
-  margin-bottom:16px;
-  border:1px solid rgba(90,154,74,.35);
-  box-shadow:0 3px 12px rgba(44,82,38,.12);
-}
-.hero-eyebrow .dot{
-  width:7px;height:7px;border-radius:50%;background:var(--coral);flex-shrink:0;
-}
-.hero h1{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:clamp(28px,7.8vw,44px);
-  font-weight:900;
-  color:var(--teal-dark);
-  line-height:1.5;
-  letter-spacing:.04em;
-  text-shadow:2px 2px 0 rgba(255,255,255,.85),-2px 2px 0 rgba(255,255,255,.85),2px -2px 0 rgba(255,255,255,.85),-2px -2px 0 rgba(255,255,255,.85),0 4px 18px rgba(255,255,255,.8);
-}
-.hero h1 .em{color:var(--coral-deep);}
-.hero-sub{
-  margin-top:12px;
-  font-size:clamp(13.5px,3.8vw,16px);
-  font-weight:700;color:var(--teal-dark);
-  letter-spacing:.05em;
-  text-shadow:1px 1px 0 #fff,-1px 1px 0 #fff,1px -1px 0 #fff,-1px -1px 0 #fff,0 2px 10px rgba(255,255,255,.9);
-}
-.trial-box{
-  margin:22px auto 0;
-  display:inline-block;
-  background:#fff;
-  border-radius:20px;
-  padding:16px 34px 18px;
-  text-align:center;
-  box-shadow:0 10px 30px rgba(44,82,38,.18);
-  border:2px solid var(--teal);
-  position:relative;
-}
-.trial-box::before{
-  content:"STAFF WANTED";
-  font-family:'Montserrat',sans-serif;
-  position:absolute;top:-13px;left:50%;transform:translateX(-50%);
-  background:var(--teal);color:#fff;
-  font-size:10.5px;font-weight:600;letter-spacing:.22em;
-  padding:4px 16px;border-radius:999px;white-space:nowrap;
-}
-.trial-box .tl{
-  font-size:13.5px;font-weight:700;color:var(--teal-dark);
-  margin-top:4px;letter-spacing:.06em;
-}
-.trial-box .tn{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:15px;font-weight:900;color:var(--text);
-  display:flex;align-items:baseline;justify-content:center;gap:3px;
-  line-height:1.1;margin-top:2px;
-}
-.trial-box .tn b{
-  font-size:52px;color:var(--coral-deep);letter-spacing:.01em;
-}
-.trial-box .tn small{font-size:16px;color:var(--coral-deep);font-weight:900;}
-.trial-box .tt{font-size:11px;color:var(--text-soft);margin-top:2px;}
-.hero-badges{
-  display:flex;justify-content:center;gap:10px;margin-top:24px;flex-wrap:wrap;
-}
-.hero-badge{
-  width:94px;height:94px;border-radius:50%;
-  background:rgba(255,255,255,.96);
-  border:2px solid var(--teal);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  font-size:11px;font-weight:700;color:var(--teal-dark);
-  text-align:center;line-height:1.45;
-  box-shadow:0 5px 16px rgba(44,82,38,.16);
-}
-.hero-badge b{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:16px;color:var(--coral-deep);
-}
-.hero-note{
-  position:relative;z-index:2;
-  background:var(--teal-dark);
-  color:#dcebd0;font-size:11px;
-  text-align:center;padding:8px 16px;letter-spacing:.03em;
-}
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--yuzu);overflow:hidden;padding:96px 0 0}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:var(--paper);clip-path:ellipse(75% 100% at 50% 100%)}
+.hero-in{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--yuzu);font-weight:900;font-size:13px;padding:6px 14px 6px 8px;border-radius:99px}
+.hero-tag b{background:var(--yuzu);color:var(--ink);border-radius:99px;padding:1px 9px;font-size:12px}
+.hero h1{font-weight:900;font-size:clamp(30px,10.2vw,84px);line-height:1.16;letter-spacing:.01em;margin:18px 0 14px}
+.hero h1 .s{display:block;font-size:.42em;letter-spacing:.06em;margin-bottom:10px;font-weight:900}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero h1 .u::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.16em;background:var(--paper);z-index:-1;border-radius:4px}
+.hero-sub{font-weight:700;font-size:15.5px;line-height:1.75}
+.hero-src{font-family:var(--hand);font-size:12.5px;color:#5b5000;margin-top:6px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 18px;max-width:520px}
+.pay div{background:var(--paper);border:2.5px solid var(--ink);border-radius:16px;padding:10px 14px;box-shadow:4px 4px 0 var(--ink)}
+.pay small{display:block;font-weight:900;font-size:12px}
+.pay b{font-family:var(--en);font-weight:700;font-size:clamp(24px,6.6vw,34px);line-height:1.1;letter-spacing:.01em}
+.pay b span{font-family:'Zen Kaku Gothic New';font-size:13px;margin-left:2px}
+.pay em{font-style:normal;font-weight:900;font-size:12px;margin-right:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips li{list-style:none;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px}
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--leaf);color:#fff;text-decoration:none;border-radius:99px;padding:16px 26px;font-weight:900;font-size:18px;box-shadow:0 6px 0 var(--leaf-d);transition:transform .15s,box-shadow .15s;max-width:440px}
+.cta:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--leaf-d)}
+.cta small{display:block;font-weight:700;font-size:11.5px;opacity:.9;line-height:1.3}
+.cta .arw{width:30px;height:30px;border-radius:50%;background:var(--yuzu);color:var(--ink);display:grid;place-items:center;font-size:16px;flex:none}
+.cta-note{font-size:12.5px;font-weight:700;margin-top:10px}
 
-/* ===== CTA ===== */
-.cta{
-  background:linear-gradient(180deg,var(--sand),#efe7d9);
-  border-top:1px solid var(--sand-deep);border-bottom:1px solid var(--sand-deep);
-  padding:32px 0 36px;
-}
-.cta-strong{
-  background:linear-gradient(180deg,var(--teal),var(--teal-deep));
-  border:none;
-}
-.cta-strong .cta-title{color:#fff;}
-.cta-strong .cta-note{color:#e6f2da;}
-.cta-title{
-  font-family:'Zen Maru Gothic',sans-serif;
-  text-align:center;font-weight:900;
-  font-size:clamp(18px,5vw,22px);color:var(--teal-dark);
-  margin-bottom:4px;line-height:1.6;letter-spacing:.03em;
-}
-.cta-note{text-align:center;font-size:12px;color:var(--text-soft);margin-bottom:18px;}
-.cta-btns{display:flex;flex-direction:column;gap:12px;max-width:480px;margin:0 auto;}
-.btn{
-  display:flex;align-items:center;justify-content:center;gap:10px;
-  border-radius:999px;text-decoration:none;
-  font-weight:900;padding:16px 22px;
-  font-size:17px;letter-spacing:.03em;
-  transition:transform .15s ease;
-  position:relative;
-}
-.btn:active{transform:scale(.97);}
-.btn svg{width:23px;height:23px;flex-shrink:0;}
-.btn-line{
-  background:linear-gradient(180deg,#08c65b,#00a63f);
-  color:#fff;
-  box-shadow:0 6px 0 #00832f,0 12px 22px rgba(0,166,63,.32);
-}
-.btn-tel{
-  background:linear-gradient(180deg,#f8b04e,var(--coral-deep));
-  color:#fff;
-  box-shadow:0 6px 0 #b85c06,0 12px 22px rgba(231,123,18,.32);
-}
-.btn small{display:block;font-size:11px;font-weight:500;opacity:.92;}
-.btn .btn-inner{display:flex;flex-direction:column;align-items:flex-start;line-height:1.3;}
-.btn .arrow{
-  position:absolute;right:20px;top:50%;
-  width:9px;height:9px;
-  border-top:3px solid rgba(255,255,255,.9);border-right:3px solid rgba(255,255,255,.9);
-  transform:translateY(-50%) rotate(45deg);
-}
-.cta-tel-num{font-size:21px;}
+.hero-art{position:relative;height:min(108vw,520px);margin:0 -6px}
+.fruit{position:absolute;border-radius:50%;overflow:hidden;border:4px solid var(--ink);background:#fff}
+.fruit img{width:100%;height:100%;object-fit:cover}
+.fruit.big{width:78%;aspect-ratio:1;right:2%;top:4%}
+.fruit.s1{width:40%;aspect-ratio:1;left:0;bottom:6%}
+.fruit.s2{width:30%;aspect-ratio:1;left:6%;top:2%}
+.leaf{position:absolute;width:22%;right:30%;top:-3%;z-index:3;transform:rotate(-12deg)}
+.badge{position:absolute;right:0;bottom:2%;z-index:4;width:34%;aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--yuzu);display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.3;font-size:clamp(13px,3.4vw,17px);transform:rotate(8deg)}
+.badge small{display:block;color:#fff;font-size:.72em;font-weight:700}
+.ring{position:absolute;inset:-14px;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring text{font-family:var(--en);font-size:11.5px;letter-spacing:3.2px;fill:var(--ink);font-weight:700}
 
-/* ===== sections ===== */
-section{padding:58px 0;}
-.sec-label{
-  font-family:'Montserrat',sans-serif;
-  text-align:center;font-size:11.5px;font-weight:600;
-  color:var(--coral-deep);letter-spacing:.3em;margin-bottom:8px;
-}
-.sec-title{
-  font-family:'Zen Maru Gothic',sans-serif;
-  text-align:center;font-weight:900;
-  font-size:clamp(22px,6vw,29px);
-  color:var(--teal-dark);line-height:1.55;
-  margin-bottom:28px;letter-spacing:.03em;
-}
-.sec-title .em{color:var(--coral-deep);}
-.sec-title .marker{background:linear-gradient(transparent 64%,#ffe3a6 64%);}
-.photo{
-  border-radius:22px;overflow:hidden;
-  box-shadow:0 8px 24px rgba(44,82,38,.14);
-  margin-bottom:22px;
-}
-.photo img{width:100%;height:auto;}
+/* ---------- belt ---------- */
+.belt-wrap{overflow:hidden;margin-top:-8px;padding:8px 0;position:relative;z-index:5}
+.belt{background:var(--ink);color:var(--yuzu);overflow:hidden;padding:13px 0;transform:rotate(-2deg);margin:0 -20px}
+.belt-in{display:flex;width:max-content;animation:belt 30s linear infinite}
+.belt span{font-weight:900;font-size:17px;padding:0 18px;white-space:nowrap;display:flex;align-items:center;gap:36px}
+.belt span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--yuzu)}
+@keyframes belt{to{transform:translateX(-50%)}}
 
-/* 悩みチェック */
-.nayami{background:var(--sand);}
-.nayami-list{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}
-.nayami-item{
-  background:#fff;
-  border-radius:16px;padding:14px 18px;
-  display:flex;align-items:center;gap:13px;
-  font-weight:700;font-size:14.5px;
-  box-shadow:0 3px 10px rgba(120,100,70,.08);
-  border:1px solid #efe8db;
-}
-.nayami-item .chk{
-  width:27px;height:27px;flex-shrink:0;border-radius:50%;
-  background:var(--teal);display:flex;align-items:center;justify-content:center;
-}
-.nayami-item .chk svg{width:15px;height:15px;}
-.nayami-close{
-  font-family:'Zen Maru Gothic',sans-serif;
-  text-align:center;font-weight:900;
-  font-size:clamp(16.5px,4.6vw,20px);color:var(--teal-dark);
-  background:#fff;border:2.5px dashed var(--coral);
-  border-radius:20px;padding:20px 18px;line-height:1.8;
-}
-.nayami-close .em{color:var(--coral-deep);font-size:1.12em;}
+/* ---------- simulator ---------- */
+.sim{background:var(--paper)}
+.sim-box{margin-top:30px;display:grid;gap:22px}
+.sim-ctrl{background:#fff;border:2.5px solid var(--ink);border-radius:22px;padding:22px 18px;box-shadow:6px 6px 0 var(--ink)}
+.q{margin-bottom:18px}
+.q:last-child{margin-bottom:0}
+.q>p{font-weight:900;font-size:14px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.q>p b{font-family:var(--en);background:var(--yuzu);border:2px solid var(--ink);border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:12px;flex:none}
+.seg{display:flex;flex-wrap:wrap;gap:6px;background:#f4f0de;padding:5px;border-radius:14px}
+.seg button{flex:1 1 auto;min-width:64px;border:0;background:transparent;font:inherit;font-weight:900;font-size:14px;padding:10px 8px;border-radius:10px;cursor:pointer;color:#4a473c;line-height:1.3}
+.seg button small{display:block;font-weight:700;font-size:11px;color:inherit;opacity:.8}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--yuzu)}
+.seg button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.only-full,.only-part{display:none}
+.sim[data-type="part"] .only-part{display:block}
+.sim[data-type="full"] .only-full{display:block}
+.sim-out{position:relative;background:var(--yuzu);border:2.5px solid var(--ink);border-radius:22px;padding:24px 20px 22px;box-shadow:6px 6px 0 var(--ink)}
+.sim-out .lbl{font-weight:900;font-size:13px;display:inline-block;background:var(--ink);color:var(--yuzu);border-radius:99px;padding:3px 12px}
+.sim-out .plan{font-weight:900;font-size:17px;margin:12px 0 4px;line-height:1.5}
+.sim-out .yen{font-family:var(--en);font-weight:700;font-size:clamp(40px,11vw,60px);line-height:1.05;letter-spacing:.01em}
+.sim-out .yen span{font-family:'Zen Kaku Gothic New';font-weight:900;font-size:16px;margin-left:4px}
+.sim-out .yen small{font-family:'Zen Kaku Gothic New';font-size:15px;font-weight:900;margin-right:6px}
+.sim-out .range{font-weight:700;font-size:13.5px;margin-top:2px}
+.sim-out .kid{margin-top:14px;background:var(--paper);border-radius:14px;padding:12px 14px;font-weight:700;font-size:14px;display:none;border:2px dashed var(--ink)}
+.sim-out .kid.on{display:block}
+.sim-out .note{font-size:11.5px;color:#4d4500;margin-top:12px;line-height:1.6}
+.sim-out .cta{margin-top:16px;max-width:none;font-size:16px}
+.bump{animation:bump .35s}
+@keyframes bump{40%{transform:scale(1.06)}}
 
-/* なぜピラティス */
-.why{background:linear-gradient(180deg,#fff,var(--teal-pale));}
-.why-lead{
-  text-align:center;font-size:14.5px;margin-bottom:24px;
-}
-.why-lead b{color:var(--teal-deep);}
-.why-compare{
-  display:flex;gap:10px;margin-bottom:22px;
-}
-.why-col{
-  flex:1;background:#fff;border-radius:16px;
-  padding:16px 12px;text-align:center;
-  border:1px solid var(--line);
-  box-shadow:0 3px 12px rgba(44,82,38,.07);
-}
-.why-col.is-main{
-  border:2px solid var(--teal);
-  box-shadow:0 8px 22px rgba(90,154,74,.22);
-  position:relative;
-}
-.why-col.is-main::before{
-  content:"当スタジオはこれ";
-  position:absolute;top:-11px;left:50%;transform:translateX(-50%);
-  background:var(--coral);color:#fff;
-  font-size:10px;font-weight:700;letter-spacing:.08em;
-  padding:2px 12px;border-radius:999px;white-space:nowrap;
-}
-.why-col h3{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:14px;color:var(--teal-dark);margin-bottom:6px;
-}
-.why-col.is-main h3{color:var(--coral-deep);margin-top:4px;}
-.why-col p{font-size:11.5px;line-height:1.7;color:var(--text-soft);}
-.why-col.is-main p{color:var(--text);font-weight:500;}
-.why-point{
-  background:#fff;
-  border-radius:20px;padding:20px 20px;
-  border:1px solid #d6e8c6;
-  font-size:14.5px;
-  box-shadow:0 4px 14px rgba(44,82,38,.08);
-}
-.why-point b{color:var(--teal-deep);}
-.why-point .hl{background:linear-gradient(transparent 64%,#d9ecc6 64%);font-weight:700;}
+/* ---------- faces ---------- */
+.faces{background:var(--ink);color:#fff;overflow:hidden}
+.faces .h2{color:#fff}
+.faces .h2 .mk{background:none;color:var(--yuzu)}
+.faces .lead{color:#d9d5c3}
+.frow{display:flex;gap:14px;width:max-content;animation:belt 60s linear infinite;margin-top:16px}
+.frow.rev{animation-direction:reverse;animation-duration:70s}
+.frow img{width:118px;height:118px;border-radius:50%;object-fit:cover;border:3px solid var(--yuzu);flex:none;background:#333}
+.frow img:nth-child(3n){border-color:#fff}
+.faces-note{font-size:11.5px;color:#9d9886;margin-top:22px;text-align:center}
 
-/* 選ばれる理由 */
-.reason-list{display:flex;flex-direction:column;gap:20px;}
-.reason{
-  background:#fff;border-radius:22px;
-  overflow:hidden;
-  border:1px solid var(--line);
-  box-shadow:0 6px 20px rgba(44,82,38,.10);
-}
-.reason-photo img{width:100%;height:195px;object-fit:cover;}
-.reason-head{
-  display:flex;align-items:center;gap:13px;
-  padding:16px 20px 0;
-}
-.reason-num{
-  font-family:'Montserrat',sans-serif;
-  font-size:12px;font-weight:600;color:#fff;
-  background:var(--teal);border-radius:999px;
-  padding:5px 12px;line-height:1;flex-shrink:0;letter-spacing:.1em;
-}
-.reason-head h3{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:17px;color:var(--teal-dark);line-height:1.55;font-weight:900;
-}
-.reason-body{padding:10px 20px 18px;font-size:14px;}
-.reason-body b{color:var(--teal-deep);}
+/* ---------- freestyle ---------- */
+.free{background:var(--paper);position:relative}
+.free-grid{display:grid;gap:30px;align-items:center}
+.free-photo{position:relative;max-width:340px;margin:0 auto}
+.free-photo img{height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;width:100%;border-radius:20px;border:3px solid var(--ink);transform:rotate(-2.5deg);box-shadow:8px 10px 0 var(--yuzu)}
+.free-photo figcaption{font-family:var(--hand);font-size:13.5px;text-align:center;margin-top:16px;color:var(--mute)}
+.free-txt .quote{font-weight:900;font-size:clamp(26px,6.6vw,40px);line-height:1.45;margin:16px 0 18px}
+.quote .y{background:var(--yuzu);padding:0 .15em;border-radius:6px}
+.free-txt p{margin-bottom:14px;font-size:15.5px}
+.free-txt .from{font-family:var(--hand);font-size:13px;color:var(--mute)}
 
-/* 体験の流れ */
-.flow{background:var(--sand);}
-.flow-list{display:flex;flex-direction:column;}
-.flow-step{
-  display:flex;gap:16px;position:relative;padding-bottom:26px;
-}
-.flow-step:last-child{padding-bottom:0;}
-.flow-step::before{
-  content:"";position:absolute;left:22px;top:48px;bottom:4px;
-  width:2px;background:#d9cdb8;
-}
-.flow-step:last-child::before{display:none;}
-.flow-num{
-  width:46px;height:46px;flex-shrink:0;border-radius:50%;
-  background:var(--coral);color:#fff;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  position:relative;z-index:1;
-  box-shadow:0 4px 10px rgba(231,123,18,.35);
-}
-.flow-num b{
-  font-family:'Montserrat',sans-serif;
-  font-weight:600;font-size:17px;line-height:1;
-}
-.flow-num span{font-size:8px;letter-spacing:.1em;line-height:1.4;font-family:'Montserrat',sans-serif;}
-.flow-body{flex:1;background:#fff;border-radius:16px;padding:15px 18px;border:1px solid #efe8db;box-shadow:0 3px 10px rgba(120,100,70,.07);}
-.flow-body h3{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:16px;color:var(--teal-dark);margin-bottom:4px;font-weight:900;
-}
-.flow-body .time{
-  display:inline-block;font-size:11px;font-weight:700;color:var(--teal-deep);
-  background:var(--teal-pale);border-radius:999px;padding:1px 10px;margin-left:6px;vertical-align:2px;
-}
-.flow-body p{font-size:13.5px;}
-.flow-body .tip{
-  margin-top:9px;font-size:12px;background:#fdf7ef;border-radius:10px;
-  padding:8px 12px;color:#a06a3a;border:1px dashed #e4c9a4;
-}
+/* ---------- days (polaroid story) ---------- */
+.days{background:var(--cream);position:relative;overflow:hidden}
+.days::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--yuzu);opacity:.5;right:-220px;top:-180px}
+.days .wrap{position:relative;z-index:1}
+.pol-grid{position:relative;display:grid;gap:34px 22px;margin-top:36px}
+.pol{background:#fff;padding:12px 12px 16px;border-radius:6px;box-shadow:0 14px 30px rgba(60,50,0,.16);position:relative}
+.pol:nth-child(odd){transform:rotate(-1.6deg)}
+.pol:nth-child(even){transform:rotate(1.4deg)}
+.pol::before{content:"";position:absolute;width:86px;height:24px;background:rgba(255,225,46,.82);top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg)}
+.pol img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:3px}
+.pol h3{font-family:var(--hand);font-size:19px;margin:12px 4px 4px;line-height:1.45}
+.pol p{font-size:14px;margin:0 4px;color:#3c3a32;line-height:1.75}
+.story{position:relative;margin-top:44px;background:var(--ink);color:#fff;border-radius:24px;padding:30px 22px;display:grid;gap:14px}
+.story .eyebrow{color:var(--yuzu)}
+.story h3{font-weight:900;font-size:clamp(21px,5vw,28px);line-height:1.5}
+.story h3 .y{color:var(--yuzu)}
+.story p{color:#e5e1d0;font-size:15px}
+.story small{color:#a39f8c;font-size:11.5px}
 
-/* 料金 */
-.price-trial{
-  background:linear-gradient(135deg,var(--coral),var(--coral-deep));
-  border-radius:22px;color:#fff;
-  padding:22px 20px;text-align:center;
-  box-shadow:0 10px 26px rgba(231,123,18,.35);
-  margin-bottom:18px;
-}
-.price-trial .pt-label{
-  display:inline-block;background:rgba(255,255,255,.22);
-  border:1px solid rgba(255,255,255,.5);
-  font-size:12px;font-weight:700;letter-spacing:.12em;
-  padding:3px 16px;border-radius:999px;margin-bottom:8px;
-}
-.price-trial .pt-name{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:19px;font-weight:900;letter-spacing:.04em;
-}
-.price-trial .pt-price{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:15px;font-weight:900;line-height:1.1;margin-top:4px;
-}
-.price-trial .pt-price b{font-size:46px;}
-.price-trial .pt-note{font-size:11.5px;opacity:.92;margin-top:6px;}
-.price-cards{display:flex;flex-direction:column;gap:12px;}
-.price-card{
-  background:#fff;border-radius:18px;
-  border:1px solid var(--line);
-  padding:16px 20px;
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  box-shadow:0 4px 12px rgba(44,82,38,.07);
-}
-.price-card.is-osusume{
-  border:2px solid var(--teal);
-  box-shadow:0 8px 22px rgba(90,154,74,.2);
-  position:relative;
-}
-.price-card.is-osusume::before{
-  content:"人気No.1";
-  position:absolute;top:-11px;left:18px;
-  background:var(--teal);color:#fff;
-  font-size:10.5px;font-weight:700;letter-spacing:.06em;
-  padding:2px 12px;border-radius:999px;
-}
-.price-name{line-height:1.4;}
-.price-name b{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:16.5px;color:var(--teal-dark);font-weight:900;display:block;
-}
-.price-name span{font-size:11.5px;color:var(--text-soft);}
-.price-val{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-weight:900;color:var(--text);
-  font-size:14px;text-align:right;white-space:nowrap;line-height:1.2;
-}
-.price-val b{font-size:24px;color:var(--teal-deep);}
-.price-val small{display:block;font-size:10.5px;font-weight:500;color:var(--text-soft);}
-.nyukai{
-  margin-top:18px;
-  background:#fff;
-  border:2.5px dashed var(--coral);
-  border-radius:18px;padding:16px 18px;
-  text-align:center;
-}
-.nyukai .nk-head{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-weight:900;font-size:15.5px;color:var(--teal-dark);
-}
-.nyukai .nk-body{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-weight:900;font-size:clamp(17px,4.8vw,21px);margin-top:2px;
-}
-.nyukai .nk-body .strike{
-  text-decoration:line-through;text-decoration-thickness:2.5px;text-decoration-color:var(--coral-deep);
-  color:var(--text-soft);font-size:.85em;
-}
-.nyukai .nk-body .zero{color:var(--coral-deep);font-size:1.25em;}
-.nyukai .nk-note{font-size:11px;color:var(--text-soft);margin-top:4px;}
-.price-disc{font-size:11px;color:var(--text-soft);text-align:center;margin-top:14px;}
+/* ---------- benefits ---------- */
+.bene{background:var(--paper)}
+.bene-grid{display:grid;gap:14px;margin-top:30px}
+.bn{position:relative;background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:22px 20px 20px;overflow:hidden}
+.bn .no{position:absolute;right:12px;top:2px;font-family:var(--en);font-weight:700;font-size:60px;line-height:1;color:var(--yuzu);-webkit-text-stroke:2px var(--ink)}
+.bn .tg{display:inline-block;font-size:11.5px;font-weight:900;background:var(--ink);color:#fff;border-radius:6px;padding:1px 8px}
+.bn h3{font-weight:900;font-size:20px;line-height:1.45;margin:8px 0 6px;position:relative}
+.bn h3 em{font-style:normal;background:linear-gradient(transparent 60%,var(--yuzu) 60%)}
+.bn p{font-size:14px;color:#3c3a32;position:relative}
+.src{font-size:11.5px;color:var(--mute);margin-top:16px}
 
-/* 声 */
-.voice{background:var(--teal-pale);}
-.voice-card{
-  background:#fff;border-radius:20px;padding:20px 20px;
-  border:1px solid #d6e8c6;margin-bottom:16px;
-  box-shadow:0 5px 16px rgba(44,82,38,.08);
-}
-.voice-head{display:flex;align-items:center;gap:14px;margin-bottom:10px;}
-.voice-avatar{
-  width:52px;height:52px;flex-shrink:0;border-radius:50%;
-  background:var(--teal);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-weight:600;font-size:20px;font-family:'Montserrat',sans-serif;
-}
-.voice-avatar.b{background:var(--coral);}
-.voice-avatar.c{background:#b79bcf;}
-.voice-meta b{display:block;font-size:14.5px;color:var(--teal-dark);}
-.voice-meta span{font-size:12px;color:var(--text-soft);}
-.voice-stars{color:#f5b83d;font-size:14px;letter-spacing:2px;}
-.voice-card h3{
-  font-family:'Zen Maru Gothic',sans-serif;
-  font-size:15.5px;color:var(--coral-deep);margin-bottom:8px;line-height:1.55;font-weight:900;
-}
-.voice-card p{font-size:13.5px;}
-.voice-disc{font-size:11px;color:var(--text-soft);text-align:center;margin-top:6px;}
+/* ---------- hamari ---------- */
+.hamari{background:var(--yuzu);position:relative}
+.hm-box{background:var(--paper);border:2.5px solid var(--ink);border-radius:24px;padding:24px 18px;box-shadow:8px 8px 0 var(--ink);margin-top:26px}
+.hm-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hm-chips button{font:inherit;font-weight:700;font-size:14.5px;border:2px solid var(--ink);background:#fff;border-radius:99px;padding:8px 14px 8px 12px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;line-height:1.4;text-align:left}
+.hm-chips button::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);flex:none;background:#fff}
+.hm-chips button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.hm-chips button[aria-pressed="true"]::before{background:var(--yuzu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%231b1b18' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat;border-color:var(--yuzu)}
+.hm-chips button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.meter{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.meter .cnt{font-family:var(--en);font-weight:700;font-size:50px;line-height:1}
+.meter .cnt small{font-size:18px}
+.bar{height:16px;background:#efe9cf;border-radius:99px;overflow:hidden;border:2px solid var(--ink)}
+.bar i{display:block;height:100%;width:0;background:var(--leaf);transition:width .4s}
+.hm-msg{font-weight:900;font-size:16.5px;margin-top:12px;min-height:2.8em}
+.hm-src{font-size:11.5px;color:#5b5000;margin-top:14px}
 
-/* Q&A */
-.qa-item{
-  background:#fff;border:1px solid var(--line);border-radius:16px;
-  margin-bottom:12px;overflow:hidden;
-  box-shadow:0 3px 10px rgba(44,82,38,.05);
-}
-.qa-item summary{
-  list-style:none;cursor:pointer;
-  display:flex;align-items:flex-start;gap:12px;
-  padding:16px 18px;font-weight:700;font-size:14.5px;color:var(--teal-dark);
-  line-height:1.6;
-}
-.qa-item summary::-webkit-details-marker{display:none;}
-.qa-q,.qa-a{
-  width:28px;height:28px;flex-shrink:0;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Montserrat',sans-serif;font-weight:600;color:#fff;font-size:13px;
-}
-.qa-q{background:var(--teal);}
-.qa-a{background:var(--coral);}
-.qa-body{
-  display:flex;gap:12px;padding:0 18px 16px;
-  font-size:13.5px;
-}
-.qa-toggle{margin-left:auto;color:var(--coral-deep);font-weight:900;flex-shrink:0;transition:transform .2s;}
-details[open] .qa-toggle{transform:rotate(45deg);}
+/* ---------- recruit ---------- */
+.recruit{background:var(--paper)}
+.tabs{display:flex;gap:8px;margin-top:28px}
+.tabs button{flex:1;font:inherit;font-weight:900;font-size:16px;border:2.5px solid var(--ink);background:#fff;border-radius:16px 16px 0 0;padding:12px 6px 10px;cursor:pointer;line-height:1.35}
+.tabs button small{display:block;font-family:var(--en);font-size:15px;letter-spacing:.02em}
+.tabs button[aria-selected="true"]{background:var(--yuzu)}
+.job{display:none;background:#fff;border:2.5px solid var(--ink);border-radius:0 0 20px 20px;border-top-width:0;padding:8px 18px 22px;box-shadow:6px 6px 0 var(--ink)}
+.job.on{display:block}
+.job dl{display:grid;grid-template-columns:5.2em 1fr;border-bottom:1.5px dashed #cfc7a6;padding:14px 0;gap:10px}
+.job dt{font-weight:900;font-size:14px}
+.job dd{font-size:14.5px}
+.job dd b{font-weight:900}
+.job dd small{display:block;color:var(--mute);font-size:12.5px}
+.job .big{font-family:var(--en);font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.25;white-space:nowrap}
+.also{margin-top:18px;background:var(--cream);border-radius:14px;padding:14px 16px;font-size:13.5px;font-weight:700}
 
-/* アクセス */
-.access{background:var(--sand);}
-.access-table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);}
-.access-table th,.access-table td{
-  padding:13px 15px;font-size:13.5px;border-bottom:1px solid #efe8db;
-  vertical-align:top;text-align:left;line-height:1.7;
-}
-.access-table tr:last-child th,.access-table tr:last-child td{border-bottom:none;}
-.access-table th{width:33%;background:var(--teal-pale);color:var(--teal-dark);font-weight:700;}
-.map-box{
-  margin-top:16px;border-radius:18px;overflow:hidden;border:1px solid var(--line);
-  box-shadow:0 6px 18px rgba(44,82,38,.12);
-}
-.map-box iframe{width:100%;height:320px;border:0;}
+/* ---------- shiori ---------- */
+.shiori{background:var(--leaf);color:#fff;position:relative;overflow:hidden}
+.shiori .h2 .mk{background:linear-gradient(transparent 62%,rgba(255,225,46,.55) 62%)}
+.shiori .lead{color:#e6f1e3}
+.book{margin-top:30px;background:var(--paper);color:var(--ink);border-radius:8px 22px 22px 8px;padding:26px 20px 24px 30px;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.book::before{content:"";position:absolute;left:10px;top:18px;bottom:18px;width:4px;background:repeating-linear-gradient(var(--ink) 0 10px,transparent 10px 22px);border-radius:2px}
+.book h3{font-family:var(--hand);font-size:22px;text-align:center;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:14px}
+.book table{width:100%;border-collapse:collapse;font-size:14.5px}
+.book th{text-align:left;font-weight:900;white-space:nowrap;padding:9px 12px 9px 0;vertical-align:top;width:5.5em}
+.book td{padding:9px 0;border-bottom:1px dotted #bdb596}
+.steps{display:grid;gap:12px;margin-top:22px;counter-reset:s}
+.step{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.35);border-radius:16px;padding:14px 16px}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--en);font-weight:700;width:38px;height:38px;border-radius:50%;background:var(--yuzu);color:var(--ink);display:grid;place-items:center;font-size:19px}
+.step b{display:block;font-weight:900;font-size:16px}
+.step span{font-size:13.5px;color:#e6f1e3}
+.promise{margin-top:22px;text-align:center;font-weight:900;font-size:clamp(19px,4.8vw,24px);line-height:1.55;background:var(--yuzu);color:var(--ink);border-radius:18px;padding:18px 16px;border:2.5px solid var(--ink)}
+.shiori .cta{background:var(--ink);box-shadow:0 6px 0 #000;margin:26px auto 0}
 
-/* footer */
-.footer{
-  background:var(--teal-dark);color:#cfe2c2;
-  padding:30px 0 116px;text-align:center;font-size:12px;line-height:2;
-}
-.footer .f-logo{
-  font-family:'Montserrat',sans-serif;
-  color:#fff;font-size:16px;font-weight:600;letter-spacing:.08em;
-  display:block;margin-bottom:2px;
-}
-.footer .f-logo span{color:var(--coral);}
-.footer .f-sub{display:block;font-size:11px;letter-spacing:.14em;margin-bottom:10px;color:#a9c99a;}
+/* ---------- faq ---------- */
+.faq{background:var(--paper)}
+.faq details{border-bottom:2px solid var(--ink);padding:4px 0}
+.faq summary{list-style:none;cursor:pointer;font-weight:900;font-size:16px;padding:16px 40px 16px 44px;position:relative;line-height:1.55}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";position:absolute;left:0;top:13px;font-family:var(--en);width:30px;height:30px;border-radius:50%;background:var(--yuzu);border:2px solid var(--ink);display:grid;place-items:center;font-size:15px}
+.faq summary::after{content:"+";position:absolute;right:6px;top:10px;font-family:var(--en);font-size:28px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 8px 18px 44px;font-size:14.5px;color:#3c3a32}
 
-/* fixed bottom cta */
-.fixed-cta{
-  position:fixed;left:0;right:0;bottom:0;z-index:200;
-  background:rgba(44,82,38,.97);
-  backdrop-filter:blur(6px);
-  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-  display:flex;gap:10px;
-  box-shadow:0 -8px 24px rgba(0,0,0,.18);
-}
-.fixed-cta .btn{flex:1;padding:12px 8px;font-size:14.5px;border-radius:999px;box-shadow:none;}
-.fixed-cta .btn small{font-size:10px;}
-.fixed-cta .btn svg{width:19px;height:19px;}
+/* ---------- access ---------- */
+.access{background:var(--cream)}
+.acc-grid{display:grid;gap:22px;margin-top:26px}
+.map{border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);background:#eee}
+.map iframe{width:100%;height:300px;border:0;display:block}
+.acc dl{display:grid;grid-template-columns:5em 1fr;gap:6px 12px;font-size:14.5px}
+.acc dt{font-weight:900}
+.acc-photo{border-radius:18px;border:2.5px solid var(--ink);margin-top:18px;aspect-ratio:16/10;object-fit:cover;width:100%}
 
-@media(min-width:600px){
-  .cta-btns{flex-direction:row;}
-  .cta-btns .btn{flex:1;}
-  .reason-photo img{height:265px;}
-}
-@media(max-width:380px){
-  .why-compare{flex-direction:column;}
-  .why-col.is-main{order:-1;margin-top:8px;}
-}
+/* ---------- final ---------- */
+.final{background:var(--yuzu);text-align:center;position:relative;overflow:hidden}
+.final::before,.final::after{content:"";position:absolute;border-radius:50%;border:3px solid var(--ink);opacity:.12}
+.final::before{width:420px;height:420px;left:-160px;bottom:-200px}
+.final::after{width:300px;height:300px;right:-120px;top:-120px}
+.final h2{font-weight:900;font-size:clamp(30px,7.6vw,52px);line-height:1.35;position:relative}
+.final p{font-weight:700;margin:14px auto 26px;position:relative;max-width:520px}
+.final .cta{margin:0 auto;position:relative}
+.final .faces-mini{display:flex;justify-content:center;margin:0 auto 22px;position:relative}
+.final .faces-mini img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--ink);margin-left:-12px}
+.final .faces-mini img:first-child{margin-left:0}
 
-/* ===== 求人用の追加 ===== */
-.p{display:inline-block;}
-.nw{white-space:nowrap;}
-.hero-in{padding-top:30px;}.hero h1{line-height:1.4;}.hero-badges{margin-top:18px;}.qa-item summary>span:nth-child(2){flex:1;}
-.pay-box{margin:20px auto 0;max-width:340px;background:#fff;border-radius:20px;padding:16px 20px 10px;box-shadow:0 10px 30px rgba(44,82,38,.18);border:2px solid var(--teal);position:relative;}
-.pay-box::before{content:"STAFF WANTED";font-family:'Montserrat',sans-serif;position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.22em;padding:4px 16px;border-radius:999px;white-space:nowrap;}
-.pay-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:2px 0;font-family:'Zen Maru Gothic',sans-serif;font-weight:900;}
-.pay-row+.pay-row{border-top:1px dashed var(--line);}
-.pay-row .k{font-size:13px;color:#fff;background:var(--teal-deep);border-radius:999px;padding:2px 12px;letter-spacing:.06em;}
-.pay-row .v{font-size:14px;color:var(--text);white-space:nowrap;}
-.pay-row .v b{font-size:28px;color:var(--coral-deep);letter-spacing:.01em;}
-.pay-box .tt{font-size:11px;color:var(--text-soft);margin-top:4px;text-align:center;}
-.btn-main{background:linear-gradient(180deg,#f8b04e,var(--coral-deep));color:#fff;box-shadow:0 6px 0 #b85c06,0 12px 22px rgba(231,123,18,.32);}
-.cta-btns{max-width:420px;}
-.job-card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 20px rgba(44,82,38,.10);margin-bottom:20px;}
-.job-head{background:linear-gradient(135deg,var(--teal),var(--teal-deep));color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;}
-.job-head h3{font-family:'Zen Maru Gothic',sans-serif;font-size:18px;font-weight:900;letter-spacing:.04em;}
-.job-head .pay{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:13px;white-space:nowrap;text-align:right;line-height:1.2;}
-.job-head .pay b{font-size:24px;}
-.job-table{width:100%;border-collapse:collapse;}
-.job-table th,.job-table td{padding:12px 14px;font-size:13.5px;border-bottom:1px solid #f0eadb;vertical-align:top;text-align:left;line-height:1.75;}
-.job-table tr:last-child th,.job-table tr:last-child td{border-bottom:none;}
-.job-table th{width:27%;color:var(--teal-dark);font-weight:700;white-space:nowrap;background:#fafcf6;}
-.job-table td b{color:var(--coral-deep);}
-.work{background:linear-gradient(180deg,#fff,var(--teal-pale));}
-.work-lead{text-align:center;font-size:14.5px;margin-bottom:22px;}
-.work-grid{display:flex;flex-direction:column;gap:12px;}
-.work-item{background:#fff;border-radius:18px;padding:16px 18px;border:1px solid #d6e8c6;box-shadow:0 4px 14px rgba(44,82,38,.07);display:flex;gap:14px;align-items:flex-start;}
-.work-item .ic{width:44px;height:44px;flex-shrink:0;border-radius:50%;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;}
-.work-item .ic svg{width:24px;height:24px;stroke:var(--teal-deep);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
-.work-item h3{font-family:'Zen Maru Gothic',sans-serif;font-size:16px;color:var(--teal-dark);font-weight:900;}
-.work-item p{font-size:13.5px;}
-.fixed-cta .btn{font-size:16px;padding:13px 8px;}
-.footer .f-logo{font-family:'Zen Maru Gothic',sans-serif;}
-.logo b{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:15px;}
+/* ---------- footer ---------- */
+.ft{background:var(--ink);color:#cfcab6;text-align:center;padding:44px 20px 120px;font-size:12.5px}
+.ft img{height:44px;width:auto;margin:0 auto 14px;background:#fff;border-radius:10px;padding:5px 10px}
+.ft a{color:var(--yuzu)}
+.ft p{margin-top:6px}
+
+/* ---------- fixed cta ---------- */
+.fx{position:fixed;left:10px;right:10px;bottom:10px;z-index:60;transform:translateY(140%);transition:transform .35s}
+.fx.on{transform:none}
+.fx a{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--leaf);color:#fff;text-decoration:none;border-radius:99px;padding:13px 18px;font-weight:900;font-size:16px;box-shadow:0 6px 18px rgba(0,0,0,.25),0 4px 0 var(--leaf-d);line-height:1.3}
+.fx a small{display:block;font-size:11px;font-weight:700;opacity:.92}
+.fx a .arw{width:26px;height:26px;border-radius:50%;background:var(--yuzu);color:var(--ink);display:grid;place-items:center;flex:none}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.pol.rv.in:nth-child(odd){transform:rotate(-1.6deg)}
+.pol.rv.in:nth-child(even){transform:rotate(1.4deg)}
+
+/* ---------- wide ---------- */
+@media (min-width:860px){
+  .pad{padding:120px 0}
+  .hero{padding-top:110px}
+  .hero-in{grid-template-columns:1.05fr .95fr;align-items:center;padding-bottom:70px}
+  .hero-art{height:600px}
+  .badge{width:30%;right:-2%}
+  .fruit.s1{width:36%;left:-2%;bottom:8%}
+  .sim-box{grid-template-columns:1.1fr .9fr;align-items:start}
+  .sim-out{position:sticky;top:90px}
+  .free-grid{grid-template-columns:.9fr 1.1fr;gap:60px}
+  .free-photo{max-width:380px}
+  .free-photo img{aspect-ratio:3/4}
+  .pol-grid{grid-template-columns:repeat(3,1fr)}
+  .story{grid-template-columns:auto 1fr;gap:10px 40px;padding:40px}
+  .story .eyebrow{grid-row:span 3}
+  .bene-grid{grid-template-columns:repeat(3,1fr)}
+  .tabs,.job{max-width:760px;margin-left:auto;margin-right:auto}
+  .tabs{margin-top:34px}
+  .job{padding:10px 30px 28px}
+  .shiori-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .acc-grid{grid-template-columns:1.2fr .8fr}
+  .fx{display:none}
+  .frow img{width:150px;height:150px}
+  .faq .wrap{max-width:780px}
+}
+@media (max-width:360px){
+  .hd-logo img{height:28px}
+  .hd-logo span{font-size:11.5px}
+  .hd-logo small{display:none}
+  .btn-s{padding:9px 12px;font-size:12.5px}
+  .pay{grid-template-columns:1fr}
+  .wrap{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
 </style>
 <!-- st-analytics -->
 <!-- アクセス解析：Google アナリティクス（G-V3ES329JR0・しっとる制作LP共通）と Microsoft Clarity（zmjm2yrjqd） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V3ES329JR0"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-V3ES329JR0');
-(function(c,l,a,r,i,t,y){
-  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-})(window, document, "clarity", "script", "zmjm2yrjqd");
-</script>
 </head>
 <body>
 
-<header class="header">
-  <div class="header-in">
-    <div class="logo">
-      <b>グループホーム <span>ゆずっこ向島</span></b>
-      <small>尾道市向島町｜介護スタッフ募集</small>
-    </div>
-    <a class="header-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&amp;entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&amp;entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>見学・相談</a>
-  </div>
+<header class="hd" id="hd">
+  <a class="hd-logo" href="#top" aria-label="ページの先頭へ">
+    <img src="images/real/logo_yuzu.png" alt="株式会社ゆず" width="399" height="149">
+    <span>グループホーム<br>ゆずっこ向島<small>介護スタッフ募集</small></span>
+  </a>
+  <a class="btn-s js-form" href="#" data-pos="header"><i></i>見学・相談</a>
 </header>
 
-<div class="hero">
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
   <div class="hero-in">
-    <span class="hero-eyebrow"><span class="dot"></span>見学・相談受付中｜尾道市向島町</span>
-    <h1>はじめての介護も、<br><span class="em">ここなら安心。</span></h1>
-    <p class="hero-sub"><span class="p">未経験・無資格OK。</span><br><span class="p">まずは見学や相談で、</span><span class="p">職場を知ってから決められます。</span></p>
-    <div class="pay-box">
-      <div class="pay-row"><span class="k">パート</span><span class="v">時給 <b>1,141</b>円〜</span></div>
-      <div class="pay-row"><span class="k">正職員</span><span class="v">月給 <b>179,704</b>円〜</span></div>
-      <p class="tt">資格・経験により優遇</p>
-    </div>
-    <div class="hero-badges">
-      <div class="hero-badge">未経験<br><b>無資格OK</b></div>
-      <div class="hero-badge">パートは<br><b>週2日〜</b></div>
-      <div class="hero-badge">お子さまと<br><b>同伴出勤</b></div>
-    </div>
-  </div>
-</div>
-<p class="hero-note"><span class="p">グループホームゆずっこ向島／</span><span class="p">ゆずっこホームむかい島</span><span class="p">（運営：株式会社ゆず）</span></p>
-
-<div class="cta">
-  <div class="wrap">
-    <p class="cta-title">まずは、<br>見学か相談から始めませんか？</p>
-    <p class="cta-note"><span class="p">応募するかどうかは、</span><span class="p">見学・相談のあとで決められます。</span></p>
-    <div class="cta-btns">
-      <a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&amp;entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&amp;entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
-        <span class="btn-inner">見学・相談を申し込む<small>入力は1分ほど・応募はそのあとでOK</small></span>
-        <span class="arrow"></span>
-      </a>
-    </div>
-  </div>
-</div>
-
-<section class="why" style="padding-top:44px;">
-  <div class="wrap">
-    <p class="sec-label">VISIT</p>
-    <h2 class="sec-title">見学・相談で、<br><span class="em">こんなことが分かります</span></h2>
-    <div class="work-grid">
-      <div class="work-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span><div><h3>職場の雰囲気</h3><p>定員18名の、家庭的なグループホームです。建物や部屋の様子を見ていただけます。</p></div></div>
-      <div class="work-item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c3 0 6 1.8 6 5.5"/></svg></span><div><h3><span class="p">スタッフや</span><span class="p">利用者様の様子</span></h3><p>一緒に働くスタッフや、利用者様の過ごし方を見ていただけます。</p></div></div>
-      <div class="work-item"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><h3><span class="p">給与・勤務日の</span><span class="p">ご相談</span></h3><p>週何日・何時から働けるか、子育てとの両立など、気になることをそのままご相談ください。</p></div></div>
-    </div>
-    <div class="nayami-close" style="margin-top:22px;"><span class="p">応募するかどうかは、</span><br><span class="em"><span class="p">見学・相談のあとで</span></span><br><span class="p">決めていただけます。</span></div>
-  </div>
-</section>
-
-<section class="nayami">
-  <div class="wrap">
-    <p class="sec-label">CHECK</p>
-    <h2 class="sec-title">こんな方を、<br><span class="em">お待ちしています</span></h2>
-    <div class="nayami-list">
-      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><span class="p">介護の仕事は初めてで、</span><span class="p">資格も持っていない</span></span></div><div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><span class="p">子どもが小さくて、</span><span class="p">働ける時間が限られる</span></span></div><div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><span class="p">ブランクがあって、</span><span class="p">復帰できるか不安</span></span></div><div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><span class="p">まずは週2〜3日から</span><span class="p">始めたい</span></span></div><div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><span class="p">向島・尾道の近くで、</span><span class="p">長く働ける職場を探している</span></span></div>
-    </div>
-    <div class="nayami-close">
-      <span class="p">ひとつでも当てはまる方は、</span><br>
-      <span class="em"><span class="p">ゆずっこ向島で</span></span><br>
-      <span class="p">一緒に働きませんか？</span>
-    </div>
-  </div>
-</section>
-
-<section class="work">
-  <div class="wrap">
-    <p class="sec-label">WORK</p>
-    <h2 class="sec-title">お仕事の内容</h2>
-    <div class="photo"><img src="images/work_temoto_仮.jpg" alt="年配の方の手に、そっと手を添える様子" loading="lazy"></div>
-    <p class="work-lead"><span class="p">定員18名（2ユニット）の</span><span class="p">グループホームです。</span><br><span class="p">少人数で暮らす利用者様の</span><span class="p">毎日を支えます。</span></p>
-    <div class="work-grid">
-      <div class="work-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3>暮らしのお手伝い</h3><p>食事・入浴・排泄・移動の介助や、食事作りなど、日常生活を支えます。</p></div></div>
-      <div class="work-item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2.5 4 2.5 4-2.5 4-2.5"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span><div><h3>レクリエーション</h3><p>利用者様と一緒に楽しむ時間をつくります。</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="sec-label">REASON</p>
-    <h2 class="sec-title">ゆずっこ向島の<br><span class="em">5つの働きやすさ</span></h2>
-    <div class="reason-list">
-      <div class="reason">
-        
-        <div class="reason-head"><span class="reason-num">01</span><h3><span class="p">未経験・無資格から</span><span class="p">始められます</span></h3></div>
-        <div class="reason-body">資格・経験・年齢・学歴は問いません。<b>ブランクのある方、介護が初めての方</b>も歓迎しています。</div>
+    <div class="hero-txt">
+      <span class="hero-tag"><b>受付中</b>見学・相談だけでもOK</span>
+      <h1>
+        <span class="s">尾道・向島のグループホームで</span>
+        <span class="p">職員だって、</span><br><span class="u">フリースタイル。</span>
+      </h1>
+      <p class="hero-sub"><span class="p">グループホームゆずっこ向島で、</span><span class="p">介護スタッフを募集しています。</span><br><span class="p">未経験・無資格から、</span><span class="p">自分に合う働き方で。</span></p>
+      <p class="hero-src">「職員だって、フリースタイル」は、ゆずの理念の言葉です。</p>
+      <div class="pay">
+        <div><small>パート</small><b><em>時給</em>1,141<span>円〜</span></b></div>
+        <div><small>正職員</small><b><em>月給</em>179,704<span>円〜</span></b></div>
       </div>
-      <div class="reason">
-        <div class="reason-photo"><img src="images/reason_madobe_仮.jpg" alt="窓辺に花のある明るい部屋" loading="lazy"></div>
-        <div class="reason-head"><span class="reason-num">02</span><h3><span class="p">子育て中の方を</span><span class="p">支える制度があります</span></h3></div>
-        <div class="reason-body">当社が運営する保育所に、<b>給食代のみで入園</b>できます。未就園のお子さまとの<b>同伴出勤</b>や、病児・病後児保育の利用もできます。</div>
-      </div>
-      <div class="reason">
-        
-        <div class="reason-head"><span class="reason-num">03</span><h3><span class="p">パートは週2日から。</span><span class="p">正職員への登用も</span></h3></div>
-        <div class="reason-body">パートは<b>週2日〜5日</b>の間で相談できます。日中の3つの時間帯から選べ、正職員への登用もあります。</div>
-      </div>
-      <div class="reason">
-        
-        <div class="reason-head"><span class="reason-num">04</span><h3><span class="p">車通勤OK。</span><span class="p">駐車場があります</span></h3></div>
-        <div class="reason-body">マイカー通勤ができ、通勤手当は実費を支給します（上限 月20,000円）。<b>尾道駅から車で約18分</b>です。</div>
-      </div>
-      <div class="reason">
-        
-        <div class="reason-head"><span class="reason-num">05</span><h3>体をいたわる福利厚生</h3></div>
-        <div class="reason-body">提携のマッサージ店で、<b>リンパマッサージを無料</b>で受けられます（予約制）。正職員は退職金制度もあります（勤続10年以上）。</div>
+      <ul class="chips">
+        <li>未経験・無資格OK</li><li>パートは週2日〜</li><li>子連れ出勤OK</li><li>車通勤OK</li>
+      </ul>
+      <a class="cta js-form" href="#" data-pos="hero"><span>まずは見学・相談する<small>入力は1分ほど・応募はそのあとで決められます</small></span><span class="arw">→</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="fruit s2"><img src="images/real/g_yuzu.jpg" alt=""></div>
+      <div class="fruit big"><img src="images/real/g_warai.jpg" alt=""></div>
+      <svg class="leaf" viewBox="0 0 120 80"><path d="M8 62 C30 10, 92 0, 114 14 C96 52, 46 78, 8 62Z" fill="#3e8e3a" stroke="#1b1b18" stroke-width="5" stroke-linejoin="round"/><path d="M14 60 C46 44, 74 30, 104 18" fill="none" stroke="#1b1b18" stroke-width="4" stroke-linecap="round"/></svg>
+      <div class="fruit s1"><img src="images/real/mk_daidokoro.jpg" alt=""></div>
+      <div class="badge">
+        <svg class="ring" viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs><text><textPath href="#c">MUKAISHIMA ・ ONOMICHI ・ YUZUCCO ・ FREE STYLE ・</textPath></text></svg>
+        <span>見学<br>だけでも<small>大歓迎</small></span>
       </div>
     </div>
   </div>
 </section>
 
-<div class="cta cta-strong">
+<div class="belt-wrap" aria-hidden="true"><div class="belt"><div class="belt-in">
+  <span>見学・相談 受付中</span><span>未経験・無資格OK</span><span>パートは週2日から</span><span>子連れ出勤OK</span><span>尾道市向島町</span><span>7.5時間勤務</span>
+  <span>見学・相談 受付中</span><span>未経験・無資格OK</span><span>パートは週2日から</span><span>子連れ出勤OK</span><span>尾道市向島町</span><span>7.5時間勤務</span>
+</div></div></div>
+
+<!-- ===== SIMULATOR ===== -->
+<section class="sim pad" id="sim" data-type="part">
   <div class="wrap">
-    <p class="cta-title">働きやすさは、<br>見学や相談で確かめてください</p>
-    <p class="cta-note"><span class="p">職場の雰囲気やスタッフの様子を</span><span class="p">見てから決められます。</span></p>
-    <div class="cta-btns">
-      <a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&amp;entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&amp;entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
-        <span class="btn-inner">見学・相談を申し込む<small>入力は1分ほど・応募はそのあとでOK</small></span>
-        <span class="arrow"></span>
-      </a>
-    </div>
-  </div>
-</div>
+    <span class="eyebrow">SIMULATION</span>
+    <h2 class="h2 rv"><span class="p">あなたの働き方を、</span><br><span class="p"><span class="mk">組み立ててみてください。</span></span></h2>
+    <p class="lead rv">日数や時間帯を選ぶと、月のお給料の目安が出ます。まずは金額を知って、気になったら見学で職場を見てから決めてください。</p>
 
-<section class="flow" style="background:#fff;">
-  <div class="wrap">
-    <p class="sec-label">RECRUIT</p>
-    <h2 class="sec-title">募集要項</h2>
-
-    <div class="job-card">
-      <div class="job-head"><h3>パート・アルバイト</h3><p class="pay">時給 <b>1,141</b>円〜</p></div>
-      <table class="job-table">
-        <tr><th>給与</th><td><b>時給1,141円〜1,295円</b><br>昇給あり</td></tr>
-        <tr><th>勤務日</th><td>週2日〜週5日（シフト制）<br><span class="p">土・日・祝に出勤できる方は</span><span class="p">大歓迎</span></td></tr>
-        <tr><th>勤務時間</th><td>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<br>（休憩60分）</td></tr>
-        <tr><th>資格</th><td>不問（無資格・未経験OK）</td></tr>
-        <tr><th>待遇</th><td><span class="p">通勤手当（上限 月20,000円）／</span><span class="p">正職員登用あり／</span><span class="p">保育所の利用／</span><span class="p">社会保険は勤務日数に応じて加入</span></td></tr>
-      </table>
-    </div>
-
-    <div class="job-card">
-      <div class="job-head"><h3>正職員</h3><p class="pay">月給 <b>179,704</b>円〜</p></div>
-      <table class="job-table">
-        <tr><th>給与</th><td><b>月給179,704円〜213,000円</b><br>無資格の方：<span class="p">179,704円〜192,000円</span><br>介護福祉士：<span class="p">189,704円〜213,000円</span><br>夜勤手当：1回 5,500円</td></tr>
-        <tr><th>賞与など</th><td><span class="p">賞与 年1回／</span><span class="p">昇給あり／</span><span class="p">退職金あり（勤続10年以上）</span></td></tr>
-        <tr><th>勤務時間</th><td>9:00〜17:30<br>8:00〜16:30<br>11:30〜20:00<br>夜勤 17:30〜翌9:30<br>（休憩60分・残業は月平均1時間）</td></tr>
-        <tr><th>休日</th><td>月8日〜9日（シフト制）<br>年間休日100日／有給休暇</td></tr>
-        <tr><th>資格</th><td>不問（無資格・未経験OK）</td></tr>
-        <tr><th>待遇</th><td><span class="p">社会保険完備／</span><span class="p">家族手当／</span><span class="p">通勤手当（上限 月20,000円）／</span><span class="p">保育所の利用／</span><span class="p">定年65歳（再雇用は70歳まで）</span></td></tr>
-      </table>
-    </div>
-    <p class="price-disc">試用期間3か月（条件は同じ）／屋内禁煙<br><span class="p">ゆずっこホームむかい島</span><span class="p">（小規模多機能型居宅介護）でも</span><span class="p">募集しています。</span><span class="p">くわしくはお問い合わせください。</span></p>
-  </div>
-</section>
-
-<section class="flow">
-  <div class="wrap">
-    <p class="sec-label">FLOW</p>
-    <h2 class="sec-title">見学・相談からの流れ</h2>
-    <div class="flow-list">
-      <div class="flow-step">
-        <div class="flow-num"><b>1</b><span>STEP</span></div>
-        <div class="flow-body">
-          <h3>フォームで見学・相談を申し込む<span class="time">約1分</span></h3>
-          <p>「見学希望」か「まず話を聞いてみたい」を選んでください。ご希望の日や、気になることがあれば書き添えてください。</p>
+    <div class="sim-box">
+      <div class="sim-ctrl rv">
+        <div class="q">
+          <p><b>1</b>働き方</p>
+          <div class="seg" data-k="type">
+            <button type="button" data-v="part" aria-pressed="true">パート<small>時給1,141円〜</small></button>
+            <button type="button" data-v="full" aria-pressed="false">正職員<small>月給179,704円〜</small></button>
+          </div>
+        </div>
+        <div class="q only-part">
+          <p><b>2</b>1週間に何日？</p>
+          <div class="seg" data-k="days">
+            <button type="button" data-v="2" aria-pressed="false">週2日</button>
+            <button type="button" data-v="3" aria-pressed="true">週3日</button>
+            <button type="button" data-v="4" aria-pressed="false">週4日</button>
+            <button type="button" data-v="5" aria-pressed="false">週5日</button>
+          </div>
+        </div>
+        <div class="q only-part">
+          <p><b>3</b>時間帯は？</p>
+          <div class="seg" data-k="slot">
+            <button type="button" data-v="8:00〜16:30" aria-pressed="true">朝から<small>8:00〜16:30</small></button>
+            <button type="button" data-v="9:00〜17:30" aria-pressed="false">日中<small>9:00〜17:30</small></button>
+            <button type="button" data-v="11:30〜20:00" aria-pressed="false">お昼から<small>11:30〜20:00</small></button>
+          </div>
+        </div>
+        <div class="q only-full">
+          <p><b>2</b>資格は？</p>
+          <div class="seg" data-k="qual">
+            <button type="button" data-v="none" aria-pressed="true">なし・研修修了<small>月給179,704円〜</small></button>
+            <button type="button" data-v="kf" aria-pressed="false">介護福祉士<small>月給189,704円〜</small></button>
+          </div>
+        </div>
+        <div class="q only-full">
+          <p><b>3</b>夜勤は月に何回？</p>
+          <div class="seg" data-k="night">
+            <button type="button" data-v="0" aria-pressed="false">0回</button>
+            <button type="button" data-v="2" aria-pressed="false">2回</button>
+            <button type="button" data-v="4" aria-pressed="true">4回</button>
+            <button type="button" data-v="5" aria-pressed="false">5回</button>
+          </div>
+        </div>
+        <div class="q">
+          <p><b>4</b>お子さまは？</p>
+          <div class="seg" data-k="kid">
+            <button type="button" data-v="no" aria-pressed="true">とくになし</button>
+            <button type="button" data-v="hoiku" aria-pressed="false">預けたい</button>
+            <button type="button" data-v="tsure" aria-pressed="false">一緒に出勤したい</button>
+          </div>
         </div>
       </div>
-      <div class="flow-step">
-        <div class="flow-num"><b>2</b><span>STEP</span></div>
-        <div class="flow-body">
-          <h3>担当者から日程のご連絡</h3>
-          <p>お電話またはメールで、見学の日にちや、お話しする時間をご相談します。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num"><b>3</b><span>STEP</span></div>
-        <div class="flow-body">
-          <h3>見学・相談</h3>
-          <p>職場の雰囲気、スタッフや利用者様の様子、お仕事の流れを見ていただきます。給与や勤務日のご相談もできます。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num"><b>4</b><span>STEP</span></div>
-        <div class="flow-body">
-          <h3><span class="p">働いてみたいと思ったら、</span><span class="p">面接へ</span></h3>
-          <p>見学や相談のあとで、ゆっくり決めていただけます。面接の日にちはその時にご相談します。</p>
-        </div>
+
+      <div class="sim-out rv" aria-live="polite">
+        <span class="lbl">あなたの働き方</span>
+        <p class="plan" id="sPlan">パート・週3日・8:00〜16:30</p>
+        <p class="yen" id="sYen"><small>月</small>約110,000<span>円〜</span></p>
+        <p class="range" id="sRange">時給の幅で計算すると 約110,000〜125,000円</p>
+        <p class="kid" id="sKid"></p>
+        <p class="note" id="sNote">※目安です。時給1,141〜1,295円 × 実働7.5時間 × 日数 × 月4.3週で計算。通勤手当などは含みません。実際の金額は、勤務日数や経験によって変わります。</p>
+        <a class="cta js-form" href="#" data-pos="simulator"><span>この働き方で見学・相談する<small>条件は見学のときに相談できます</small></span><span class="arw">→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<!-- ===== FACES ===== -->
+<section class="faces pad" aria-labelledby="facesH">
   <div class="wrap">
-    <p class="sec-label">Q&amp;A</p>
-    <h2 class="sec-title">よくあるご質問</h2>
-    <details class="qa-item" open>
-      <summary><span class="qa-q">Q</span><span><span class="p">本当に未経験・無資格でも</span><span class="p">大丈夫ですか？</span></span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>はい。資格・経験・年齢は問いません。未経験の方やブランクのある方も歓迎しています。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span>見学や相談だけでもいいですか？</span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>はい。フォームで「見学希望」か「まず話を聞いてみたい」を選んでください。職場を見たあとで、応募するかどうかを決められます。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span><span class="p">見学や相談をしたら、</span><span class="p">応募しないといけませんか？</span></span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>いいえ。見学や相談のあとで、ゆっくり決めていただけます。見学だけ・相談だけのお申し込みも歓迎です。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span><span class="p">子どもが小さいのですが、</span><span class="p">働けますか？</span></span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>当社運営の保育所に給食代のみで入園でき、未就園のお子さまとの同伴出勤もできます。勤務日や時間もご相談ください。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span>夜勤はありますか？</span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>正職員は夜勤があります（1回につき手当5,500円）。パートは日中の3つの時間帯での勤務です。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span>車の免許は必要ですか？</span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>必須ではありません。マイカー通勤ができ、駐車場もあります。</p></div>
-    </details>
-    <details class="qa-item">
-      <summary><span class="qa-q">Q</span><span>扶養の範囲内で働けますか？</span><span class="qa-toggle">＋</span></summary>
-      <div class="qa-body"><span class="qa-a">A</span><p>パートは週2日から相談できます。ご希望の働き方は、お問い合わせの際にお聞かせください。</p></div>
-    </details>
+    <span class="eyebrow">YUZU FAMILY</span>
+    <h2 class="h2 rv" id="facesH"><span class="p">ゆずには、</span><span class="p"><span class="mk">いい顔</span>が多い。</span></h2>
+    <p class="lead rv">はたらく人、暮らす人。ゆずのグループの施設で撮影した写真です。</p>
   </div>
+  <div class="frow" id="fr1" aria-hidden="true"></div>
+  <div class="frow rev" id="fr2" aria-hidden="true"></div>
+  <p class="faces-note">写真：株式会社ゆず（グループ各施設）</p>
 </section>
 
-<section class="access">
-  <div class="wrap">
-    <p class="sec-label">ACCESS</p>
-    <h2 class="sec-title">勤務地・アクセス</h2>
-    <div class="photo"><img src="images/access_umi_仮.jpg" alt="瀬戸内の海と島の景色" loading="lazy"></div>
-    <table class="access-table">
-      <tr><th>事業所</th><td>グループホームゆずっこ向島</td></tr>
-      <tr><th>住所</th><td>広島県尾道市向島町5794-1</td></tr>
-      <tr><th>アクセス</th><td>JR尾道駅から車で約18分<br>マイカー通勤OK・駐車場あり</td></tr>
-      <tr><th>定員</th><td>18名（2ユニット）</td></tr>
-      <tr><th>運営</th><td>株式会社ゆず</td></tr>
-    </table>
-    <div class="map-box">
-      <iframe src="https://maps.google.com/maps?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E5%90%91%E5%B3%B6%E7%94%BA5794-1&z=14&output=embed" loading="lazy" title="グループホームゆずっこ向島の地図" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<!-- ===== FREESTYLE ===== -->
+<section class="free pad">
+  <div class="wrap free-grid">
+    <figure class="free-photo rv">
+      <img src="images/real/poster.jpg" alt="施設に飾られている、ゆずの理念のポスター" loading="lazy" width="1000" height="1500">
+      <figcaption>施設に飾られている、ゆずの理念</figcaption>
+    </figure>
+    <div class="free-txt">
+      <span class="eyebrow">PHILOSOPHY</span>
+      <p class="quote rv"><span class="p">いつまでも、</span><span class="p">どこまでも、</span><br><span class="y">フリースタイル。</span></p>
+      <p class="rv">ゆずっこ向島が掲げているのは、この言葉です。入居者さんが、行きたい場所に行き、会いたい人に会い、今までと変わらない暮らしを続けられるように。</p>
+      <p class="rv">そしてそれは、働く人も同じです。子育て中の人、ブランクがある人、介護がはじめての人。それぞれの家庭の事情があっても働ける職場を目指して、7.5時間勤務や子連れ出勤など、工夫を重ねてきました。</p>
+      <p class="from rv">株式会社ゆずのホームページ・施設紹介より</p>
     </div>
   </div>
 </section>
 
-<div class="cta cta-strong">
+<!-- ===== DAYS ===== -->
+<section class="days pad">
   <div class="wrap">
-    <p class="cta-title">まずは見学・相談から。<br>お気軽にお申し込みください</p>
-    <p class="cta-note"><span class="p">入力は1分ほど。</span><span class="p">担当者からご連絡します。</span></p>
-    <div class="cta-btns">
-      <a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&amp;entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&amp;entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
-        <span class="btn-inner">見学・相談を申し込む<small>入力は1分ほど・応募はそのあとでOK</small></span>
-        <span class="arrow"></span>
-      </a>
+    <span class="eyebrow">DAYS IN MUKAISHIMA</span>
+    <h2 class="h2 rv"><span class="p">ゆずっこ向島の、</span><br><span class="p"><span class="mk">ふだんの風景。</span></span></h2>
+    <p class="lead rv">定員18名（9名×2ユニット）の、家庭的なグループホームです。同じ建物に小規模多機能と保育園があり、毎日いろんな世代が行き交います。</p>
+    <div class="pol-grid">
+      <figure class="pol rv"><img src="images/real/mk_daidokoro.jpg" alt="台所で入居者さんとスタッフが一緒に食器を洗っている" loading="lazy"><h3>台所に、いっしょに立つ。</h3><p>食器洗いも、できることは一緒に。買って、作って、食べて、季節を感じる暮らしです。</p></figure>
+      <figure class="pol rv"><img src="images/real/mk_taiso.jpg" alt="リビングでスタッフと入居者さんが両手を上げて体操をしている" loading="lazy"><h3>みんなで、のびーっと。</h3><p>リビングでの体操。介護の技術より先に、一緒に楽しむことから覚えていけます。</p></figure>
+      <figure class="pol rv"><img src="images/real/mk_hoikuen.jpg" alt="隣の保育園で、保育士と子どもたちがパラバルーンで遊んでいる" loading="lazy"><h3>となりは、保育園。</h3><p>子どもの笑い声が聞こえる施設です。昔遊びや行事で、子どもたちと関わる日もあります。</p></figure>
+    </div>
+    <div class="story rv">
+      <span class="eyebrow">EPISODE</span>
+      <h3><span class="p">「結婚式を</span><span class="p">挙げれんかったから、</span><span class="p">挙げたかったなぁ」</span><br><span class="y"><span class="p">その一言から、</span><span class="p">本当に結婚式を</span><span class="p">開きました。</span></span></h3>
+      <p>同じ建物の「ゆずっこホームむかい島」での出来事です。利用者さんがぽつりと話した想いを叶えるために、タキシードとドレスを用意し、ご家族も招いて式を挙げました。「やりたいこと」を、みんなで本気で考える職場です。</p>
+      <small>株式会社ゆずのホームページ・施設紹介より</small>
     </div>
   </div>
-</div>
+</section>
 
-<footer class="footer">
+<!-- ===== BENEFITS ===== -->
+<section class="bene pad">
   <div class="wrap">
-    <span class="f-logo">グループホーム <span>ゆずっこ向島</span></span>
-    <span class="f-sub">介護スタッフ募集</span>
-    広島県尾道市向島町5794-1<br>
-    運営：株式会社ゆず
+    <span class="eyebrow">WHY YUZU</span>
+    <h2 class="h2 rv"><span class="p">はたらく人にも、</span><br><span class="p"><span class="mk">やさしい仕組み。</span></span></h2>
+    <div class="bene-grid">
+      <article class="bn rv"><span class="no">01</span><span class="tg">みんな</span><h3><em>7.5時間</em>勤務</h3><p>1日の勤務は休憩を除いて7.5時間。残業は月平均1時間ほどです。</p></article>
+      <article class="bn rv"><span class="no">02</span><span class="tg">子育て中</span><h3>保育所は<em>給食代のみ</em></h3><p>当社運営の保育所に入園できます。病児・病後児保育もあります。</p></article>
+      <article class="bn rv"><span class="no">03</span><span class="tg">子育て中</span><h3><em>子連れ出勤</em>OK</h3><p>未就園のお子さまと一緒に出勤できます。まずはご相談ください。</p></article>
+      <article class="bn rv"><span class="no">04</span><span class="tg">はじめて</span><h3>資格は<em>働きながら</em></h3><p>無資格からスタートOK。介護福祉士などの資格取得の支援制度があります。</p></article>
+      <article class="bn rv"><span class="no">05</span><span class="tg">正職員</span><h3>賞与・昇給・<em>退職金</em></h3><p>賞与年1回、昇給あり。退職金は勤続10年以上。家族手当もあります。</p></article>
+      <article class="bn rv"><span class="no">06</span><span class="tg">みんな</span><h3><em>70歳</em>まで再雇用</h3><p>定年は65歳。そのあとも70歳まで、条件を変えずに働けます。</p></article>
+    </div>
+    <p class="src">※ジョブメドレー掲載の求人情報（2026年11月22日更新）と、株式会社ゆずのホームページの記載をもとにしています。</p>
   </div>
+</section>
+
+<!-- ===== HAMARI ===== -->
+<section class="hamari pad">
+  <div class="wrap">
+    <span class="eyebrow">CHECK</span>
+    <h2 class="h2 rv"><span class="p">こんな人、</span><span class="p">ゆずに</span><span class="p">ハマります。</span></h2>
+    <p class="lead rv" style="color:#3a3400">当てはまるものを押してみてください。ひとつでもあれば、きっと合う場所です。</p>
+    <div class="hm-box rv">
+      <div class="hm-chips" id="hm">
+        <button type="button" aria-pressed="false">人の話を聞くのが好き</button>
+        <button type="button" aria-pressed="false">観察するのが好き</button>
+        <button type="button" aria-pressed="false">待つことが苦にならない</button>
+        <button type="button" aria-pressed="false">ワクワクすることが好き</button>
+        <button type="button" aria-pressed="false">固定概念にとらわれない</button>
+        <button type="button" aria-pressed="false">子育てしながら働きたい</button>
+        <button type="button" aria-pressed="false">異業種・未経験から始めたい</button>
+        <button type="button" aria-pressed="false">居心地のいい職場で働きたい</button>
+        <button type="button" aria-pressed="false">経験を活かしてキャリアアップしたい</button>
+        <button type="button" aria-pressed="false">アーティストの「ゆず」が好き</button>
+      </div>
+      <div class="meter"><p class="cnt"><span id="hmN">0</span><small>/10</small></p><div class="bar"><i id="hmBar"></i></div></div>
+      <p class="hm-msg" id="hmMsg">押すと、ハマり度が上がります。</p>
+      <p class="hm-src">項目は、株式会社ゆずのホームページ「こんな人、ハマリます」より。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECRUIT ===== -->
+<section class="recruit pad" id="recruit">
+  <div class="wrap">
+    <span class="eyebrow">RECRUIT</span>
+    <h2 class="h2 rv">募集要項</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-controls="jobP" id="tabP">パート・アルバイト<small>時給1,141円〜</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="jobF" id="tabF">正職員<small>月給179,704円〜</small></button>
+    </div>
+    <div class="job on" id="jobP" role="tabpanel" aria-labelledby="tabP">
+      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
+      <dl><dt>給与</dt><dd><span class="big">時給1,141〜1,295円</span><small>昇給あり</small></dd></dl>
+      <dl><dt>勤務日</dt><dd>週2日〜週5日（シフト制）<small>土・日・祝に出勤できる方は大歓迎</small></dd></dl>
+      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<small>休憩60分・実働7.5時間</small></dd></dl>
+      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
+      <dl><dt>待遇</dt><dd>通勤手当（上限 月20,000円）／正職員登用あり／保育所の利用／社会保険は勤務日数に応じて加入</dd></dl>
+    </div>
+    <div class="job" id="jobF" role="tabpanel" aria-labelledby="tabF">
+      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
+      <dl><dt>給与</dt><dd><span class="big">月給179,704〜<br>213,000円</span><small>無資格の方：179,704〜192,000円／介護福祉士：189,704〜213,000円／夜勤手当 1回5,500円</small></dd></dl>
+      <dl><dt>賞与など</dt><dd>賞与年1回／昇給あり／退職金あり（勤続10年以上）</dd></dl>
+      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<br>夜勤 17:30〜翌9:30<small>休憩60分・残業は月平均1時間</small></dd></dl>
+      <dl><dt>休日</dt><dd>月8〜9日（シフト制）・年間休日100日／有給休暇</dd></dl>
+      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
+      <dl><dt>待遇</dt><dd>社会保険完備／家族手当／通勤手当（上限 月20,000円）／保育所の利用／定年65歳（再雇用は70歳まで）／試用期間3か月（条件は同じ）／屋内禁煙</dd></dl>
+    </div>
+    <p class="also" style="max-width:760px;margin-left:auto;margin-right:auto">同じ建物の「ゆずっこホームむかい島」（小規模多機能型居宅介護）でも募集しています。見学・相談のときに、あわせてお聞きください。</p>
+  </div>
+</section>
+
+<!-- ===== SHIORI ===== -->
+<section class="shiori pad" id="visit">
+  <div class="wrap shiori-grid">
+    <div>
+      <span class="eyebrow">VISIT</span>
+      <h2 class="h2 rv"><span class="p">応募の前に、</span><br><span class="p"><span class="mk">見に来てください。</span></span></h2>
+      <p class="lead rv">いきなり面接ではなく、まずは見学や相談から。職場の雰囲気を見て、働き方の希望を話してから、応募するかどうかを決められます。</p>
+      <div class="book rv">
+        <h3>見学のしおり</h3>
+        <table>
+          <tr><th>見られるもの</th><td>リビングやお部屋、台所など、職場の様子</td></tr>
+          <tr><th>会える人</th><td>一緒に働くスタッフ、暮らしている入居者さん</td></tr>
+          <tr><th>話せること</th><td>勤務日・時間・お子さまのことなど、働き方の希望</td></tr>
+          <tr><th>服装</th><td>普段着で大丈夫です</td></tr>
+          <tr><th>持ち物</th><td>とくにありません</td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <div class="steps">
+        <div class="step rv"><div><b>見学・相談を申し込む</b><span>下のボタンから。お名前とご連絡先だけで、1分ほどで終わります。</span></div></div>
+        <div class="step rv"><div><b>担当者からご連絡</b><span>お電話またはメールで、見学の日にちや、お話しする時間をご相談します。</span></div></div>
+        <div class="step rv"><div><b>見学・相談</b><span>職場を見ていただき、気になることを何でも聞いてください。</span></div></div>
+        <div class="step rv"><div><b>応募するか、ゆっくり決める</b><span>その場で決めなくて大丈夫です。</span></div></div>
+      </div>
+      <p class="promise rv"><span class="p">見学や相談をしても、</span><span class="p">応募しなくて大丈夫です。</span></p>
+      <a class="cta js-form" href="#" data-pos="visit"><span>見学・相談を申し込む<small>入力は1分ほど</small></span><span class="arw">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq pad">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2 class="h2 rv">よくある質問</h2>
+    <details><summary>見学や相談をしたら、応募しないといけませんか？</summary><p>いいえ。見学・相談のあとで、応募するかどうかを決めていただけます。お話を聞くだけでも大丈夫です。</p></details>
+    <details><summary>介護の経験も資格もありませんが、大丈夫ですか？</summary><p>大丈夫です。未経験・無資格から始めた方も多く働いています。資格の取得を支援する制度もあります。</p></details>
+    <details><summary>子どもが小さいのですが、働けますか？</summary><p>当社運営の保育所に給食代のみで入園でき、未就園のお子さまとの同伴出勤もできます。勤務日や時間もご相談ください。</p></details>
+    <details><summary>夜勤はありますか？</summary><p>正職員は夜勤があります（1回につき手当5,500円）。パートは日中の3つの時間帯での勤務です。</p></details>
+    <details><summary>ブランクがあっても大丈夫ですか？</summary><p>大丈夫です。見学や相談のときに、不安なことをそのままお聞かせください。</p></details>
+    <details><summary>車で通勤できますか？</summary><p>車通勤OKです。通勤手当（上限 月20,000円）もあります。</p></details>
+  </div>
+</section>
+
+<!-- ===== ACCESS ===== -->
+<section class="access pad">
+  <div class="wrap">
+    <span class="eyebrow">ACCESS</span>
+    <h2 class="h2 rv">場所</h2>
+    <div class="acc-grid">
+      <div class="map rv"><iframe src="https://maps.google.com/maps?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E5%90%91%E5%B3%B6%E7%94%BA5794-1&z=14&output=embed" loading="lazy" title="グループホームゆずっこ向島の地図" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="acc rv">
+        <dl>
+          <dt>施設名</dt><dd>グループホームゆずっこ向島</dd>
+          <dt>住所</dt><dd>〒722-0073<br>広島県尾道市向島町5794-1</dd>
+          <dt>通勤</dt><dd>車通勤OK（駐車場あり）</dd>
+          <dt>運営</dt><dd>株式会社ゆず</dd>
+        </dl>
+        <img class="acc-photo" src="images/real/mk_living.jpg" alt="ゆずっこ向島の明るいリビング" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL ===== -->
+<section class="final pad">
+  <div class="wrap">
+    <div class="faces-mini" aria-hidden="true">
+      <img src="images/real/face/f14.jpg" alt=""><img src="images/real/face/f17.jpg" alt=""><img src="images/real/face/f26.jpg" alt=""><img src="images/real/face/f49.jpg" alt=""><img src="images/real/face/f7.jpg" alt="">
+    </div>
+    <h2 class="rv"><span class="p">まずは一度、</span><br><span class="p">向島に遊びに</span><span class="p">来てください。</span></h2>
+    <p class="rv">見学だけ、相談だけでも大歓迎です。<br>ボタンを押すと、お問い合わせフォームが開きます。</p>
+    <a class="cta js-form" href="#" data-pos="final"><span>見学・相談を申し込む<small>入力は1分ほど・応募はそのあとで決められます</small></span><span class="arw">→</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <img src="images/real/logo_yuzu.png" alt="株式会社ゆず" width="399" height="149">
+  <p>グループホームゆずっこ向島（運営：株式会社ゆず）</p>
+  <p>〒722-0073 広島県尾道市向島町5794-1</p>
+  <p><a href="https://yuzucco.com/" target="_blank" rel="noopener">株式会社ゆず ホームページ</a></p>
+  <p style="margin-top:14px;font-size:11px;color:#8d8875">写真：株式会社ゆず</p>
 <p class="st-analytics-note" style="max-width:640px;margin:16px auto 0;padding:0 4px;font-size:11px;line-height:1.7;opacity:.75;text-align:left">このページでは、見られ方を知り、より分かりやすくするために、Google アナリティクスと Microsoft Clarityを使っています。Cookie を使い、ページの閲覧やクリック・スクロールの様子を集めます。これらのツールで、名前や連絡先など、あなたを特定する情報は集めません。詳しくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener" style="color:inherit">Google</a> と <a href="https://privacy.microsoft.com/ja-jp/privacystatement" target="_blank" rel="noopener" style="color:inherit">Microsoft</a> の説明をご覧ください。</p>
 </footer>
 
-<div class="fixed-cta">
-  <a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&amp;entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&amp;entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
-    <span class="btn-inner">見学・相談を申し込む<small>入力は1分ほど・応募はそのあとでOK</small></span>
-  </a>
-</div>
+<div class="fx" id="fx"><a class="js-form" href="#" data-pos="fixed"><span>見学・相談を申し込む<small>入力1分・応募はあとで決められます</small></span><span class="arw">→</span></a></div>
 
+<script>
+(function(){
+  var FORM='https://docs.google.com/forms/d/e/1FAIpQLSc-pqLuTHg7xNpm5Teceifz2fvd9QEAu9VmKwZ90QazX7Fcvg/viewform?usp=pp_url&entry.212861153=%E4%BB%8B%E8%AD%B7%E8%81%B7&entry.158455450=%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%86%E3%81%9A%E3%81%A3%E3%81%93%E5%90%91%E5%B3%B6%EF%BC%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%89';
+  document.querySelectorAll('.js-form').forEach(function(a){a.href=FORM;a.target='_blank';a.rel='noopener';});
+
+  /* header & fixed cta */
+  var hd=document.getElementById('hd'),fx=document.getElementById('fx');
+  function onScroll(){var y=window.scrollY;hd.classList.toggle('on',y>30);
+    var nearEnd=(window.innerHeight+y)>(document.body.scrollHeight-420);fx.classList.toggle('on',y>560&&!nearEnd);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* reveal */
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});rv.forEach(function(el){io.observe(el);});}
+  else rv.forEach(function(el){el.classList.add('in');});
+
+  /* faces */
+  var A=['f10','f1','f11','f17','f12','f18','f13','f19','f14','f2','f15','f20','f16','f21','f16_5','f28','f16_7','f3','f23','f31','f25','f32','f26','f49'];
+  var B=['f27','f35','f30','f8','f33','f57_5','f34','f5','f36','f50','f37','f52','f38','f53','f39','f55','f54','f56','f58','f57','f6','f59','f60','f9','f7'];
+  function fill(id,arr){var el=document.getElementById(id),h='';arr.concat(arr).forEach(function(n){h+='<img src="images/real/face/'+n+'.jpg" alt="" loading="lazy" width="360" height="360">';});el.innerHTML=h;}
+  fill('fr1',A);fill('fr2',B);
+
+  /* simulator */
+  var sim=document.getElementById('sim'),st={type:'part',days:'3',slot:'8:00〜16:30',qual:'none',night:'4',kid:'no'};
+  var fmt=function(n){return n.toLocaleString('ja-JP');};
+  var r100=function(n){return Math.round(n/100)*100;};
+  var KID={no:'',hoiku:'当社運営の保育所に、給食代のみで入園できます。病児・病後児保育もあります。',tsure:'未就園のお子さまと一緒に出勤できます。見学のときに、勤務日や時間とあわせてご相談ください。'};
+  function calc(){
+    var plan,yen,range,note;
+    if(st.type==='part'){
+      var d=+st.days,lo=r100(1141*7.5*d*4.3),hi=r100(1295*7.5*d*4.3);
+      plan='パート・週'+d+'日・'+st.slot;yen=lo;range='時給の幅で計算すると 約'+fmt(lo)+'〜'+fmt(hi)+'円';
+      note='※目安です。時給1,141〜1,295円 × 実働7.5時間 × 日数 × 月4.3週で計算。通勤手当などは含みません。実際の金額は、勤務日数や経験によって変わります。';
+    }else{
+      var base=st.qual==='kf'?189704:179704,top=st.qual==='kf'?213000:192000,n=+st.night,na=5500*n;
+      plan='正職員・'+(st.qual==='kf'?'介護福祉士':'資格なし')+'・夜勤 月'+n+'回';yen=base+na;
+      range='月給 '+fmt(base)+'〜'+fmt(top)+'円 ＋ 夜勤手当 '+fmt(na)+'円';
+      note='※目安です。月給に夜勤手当（1回5,500円）を足した額で、通勤手当・家族手当などは含みません。賞与は年1回です。夜勤の回数はシフトで決まります。';
+    }
+    document.getElementById('sPlan').textContent=plan;
+    var y=document.getElementById('sYen');y.innerHTML='<small>月</small>約'+fmt(yen)+'<span>円〜</span>';
+    y.classList.remove('bump');void y.offsetWidth;y.classList.add('bump');
+    document.getElementById('sRange').textContent=range;
+    document.getElementById('sNote').textContent=note;
+    var k=document.getElementById('sKid');k.textContent=KID[st.kid];k.classList.toggle('on',!!KID[st.kid]);
+    sim.dataset.type=st.type;
+  }
+  sim.querySelectorAll('.seg').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});st[g.dataset.k]=b.dataset.v;calc();});});
+  calc();
+
+  /* hamari */
+  var hm=document.getElementById('hm'),msgs=['押すと、ハマり度が上がります。','いいですね。ゆずに合いそうです。','かなりハマりそうです。一度、見に来ませんか？','もう、ほぼゆずの人です。見学でお待ちしています。'];
+  hm.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');
+    var n=hm.querySelectorAll('[aria-pressed="true"]').length;document.getElementById('hmN').textContent=n;document.getElementById('hmBar').style.width=(n*10)+'%';
+    document.getElementById('hmMsg').textContent=msgs[n===0?0:n<3?1:n<6?2:3];});
+
+  /* tabs */
+  var tabs=document.querySelectorAll('.tabs button');
+  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',on);});});});
+})();
+</script>
 <script>
 // 計測：どのボタンが、ページのどこで押されたか／どこまで読まれたかを GA（と Clarity）に送る
 (function(){
