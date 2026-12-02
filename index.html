@@ -240,6 +240,8 @@ a{color:inherit}
 
 /* ---------- access ---------- */
 .access{background:var(--cream)}
+.hp-link{display:block;margin:18px 0;padding:14px 18px;background:#fff;border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);font-weight:900;color:var(--ink);text-decoration:none;line-height:1.4}
+.hp-link small{display:block;font-weight:500;font-size:12px;margin-top:2px}
 .acc-grid{display:grid;gap:22px;margin-top:26px}
 .map{border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);background:#eee}
 .map iframe{width:100%;height:300px;border:0;display:block}
@@ -510,7 +512,7 @@ gtag('config', 'G-V3ES329JR0');
     <h2 class="h2 rv"><span class="p">はたらく人にも、</span><br><span class="p"><span class="mk">やさしい仕組み。</span></span></h2>
     <div class="bene-grid">
       <article class="bn rv"><span class="no">01</span><span class="tg">みんな</span><h3><em>7.5時間</em>勤務</h3><p>1日の勤務は休憩を除いて7.5時間。残業は月平均1時間ほどです。</p></article>
-      <article class="bn rv"><span class="no">02</span><span class="tg">子育て中</span><h3>保育所は<em>給食代のみ</em></h3><p>当社運営の保育所に入園できます。病児・病後児保育もあります。</p></article>
+      <article class="bn rv"><span class="no">02</span><span class="tg">子育て中</span><h3><span class="p">保育所は</span><em><span class="p">給食費・</span><span class="p">教材費のみ</span></em></h3><p>当社運営の保育所に入園できます。病児・病後児保育もあります。</p></article>
       <article class="bn rv"><span class="no">03</span><span class="tg">子育て中</span><h3><em>子連れ出勤</em>OK</h3><p>未就園のお子さまと一緒に出勤できます。まずはご相談ください。</p></article>
       <article class="bn rv"><span class="no">04</span><span class="tg">はじめて</span><h3>資格は<em>働きながら</em></h3><p>無資格からスタートOK。介護福祉士などの資格取得の支援制度があります。</p></article>
       <article class="bn rv"><span class="no">05</span><span class="tg">正職員</span><h3>賞与・昇給・<em>退職金</em></h3><p>賞与年1回、昇給あり。退職金は勤続10年以上。家族手当もあります。</p></article>
@@ -614,7 +616,7 @@ gtag('config', 'G-V3ES329JR0');
     <h2 class="h2 rv">よくある質問</h2>
     <details><summary>見学や相談をしたら、応募しないといけませんか？</summary><p>いいえ。見学・相談のあとで、応募するかどうかを決めていただけます。お話を聞くだけでも大丈夫です。</p></details>
     <details><summary>介護の経験も資格もありませんが、大丈夫ですか？</summary><p>大丈夫です。未経験・無資格から始めた方も多く働いています。資格の取得を支援する制度もあります。</p></details>
-    <details><summary>子どもが小さいのですが、働けますか？</summary><p>当社運営の保育所に給食代のみで入園でき、未就園のお子さまとの同伴出勤もできます。勤務日や時間もご相談ください。</p></details>
+    <details><summary>子どもが小さいのですが、働けますか？</summary><p>当社運営の保育所に給食費・教材費のみで入園でき、未就園のお子さまとの同伴出勤もできます。勤務日や時間もご相談ください。</p></details>
     <details><summary>夜勤はありますか？</summary><p>正職員は夜勤があります（1回につき手当5,500円）。パートは日中の3つの時間帯での勤務です。</p></details>
     <details><summary>ブランクがあっても大丈夫ですか？</summary><p>大丈夫です。見学や相談のときに、不安なことをそのままお聞かせください。</p></details>
     <details><summary>車で通勤できますか？</summary><p>車通勤OKです。通勤手当（上限 月20,000円）もあります。</p></details>
@@ -635,6 +637,7 @@ gtag('config', 'G-V3ES329JR0');
           <dt>通勤</dt><dd>車通勤OK（駐車場あり）</dd>
           <dt>運営</dt><dd>株式会社ゆず</dd>
         </dl>
+        <a class="hp-link" href="https://yuzucco.com/?page_id=359" target="_blank" rel="noopener" data-pos="hp"><span class="p">会社の考え方・</span><span class="p">スタッフの声を見る →</span><small>株式会社ゆずのホームページ（別のページが開きます）</small></a>
         <img class="acc-photo" src="images/real/mk_living.jpg" alt="ゆずっこ向島の明るいリビング" loading="lazy">
       </div>
     </div>
@@ -692,7 +695,7 @@ gtag('config', 'G-V3ES329JR0');
   var sim=document.getElementById('sim'),st={type:'part',days:'3',slot:'8:00〜16:30',qual:'none',night:'4',kid:'no'};
   var fmt=function(n){return n.toLocaleString('ja-JP');};
   var r100=function(n){return Math.round(n/100)*100;};
-  var KID={no:'',hoiku:'当社運営の保育所に、給食代のみで入園できます。病児・病後児保育もあります。',tsure:'未就園のお子さまと一緒に出勤できます。見学のときに、勤務日や時間とあわせてご相談ください。'};
+  var KID={no:'',hoiku:'当社運営の保育所に、給食費・教材費のみで入園できます。病児・病後児保育もあります。',tsure:'未就園のお子さまと一緒に出勤できます。見学のときに、勤務日や時間とあわせてご相談ください。'};
   function calc(){
     var plan,yen,range,note;
     if(st.type==='part'){
