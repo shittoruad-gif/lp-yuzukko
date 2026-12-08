@@ -111,6 +111,8 @@ a{color:inherit}
 .only-full,.only-part{display:none}
 .sim[data-type="part"] .only-part{display:block}
 .sim[data-type="full"] .only-full{display:block}
+.only-part-i,.only-full-i{display:none}
+.sim[data-type="part"] .only-part-i,.sim[data-type="full"] .only-full-i{display:inline}
 .sim-out{position:relative;background:var(--yuzu);border:2.5px solid var(--ink);border-radius:22px;padding:24px 20px 22px;box-shadow:6px 6px 0 var(--ink)}
 .sim-out .lbl{font-weight:900;font-size:13px;display:inline-block;background:var(--ink);color:var(--yuzu);border-radius:99px;padding:3px 12px}
 .sim-out .plan{font-weight:900;font-size:17px;margin:12px 0 4px;line-height:1.5}
@@ -359,7 +361,7 @@ gtag('config', 'G-V3ES329JR0');
       <p class="hero-src">「職員だって、フリースタイル」は、ゆずの理念の言葉です。</p>
       <div class="pay">
         <div><small>パート</small><b><em>時給</em>1,141<span>円〜</span></b></div>
-        <div><small>正職員</small><b><em>月給</em>179,704<span>円〜</span></b></div>
+        <div><small>正職員</small><b><em>月給</em>188,979<span>円〜</span></b></div>
       </div>
       <ul class="chips">
         <li>未経験・無資格OK</li><li>パートは週2日〜</li><li>子連れ出勤OK</li><li>車通勤OK</li>
@@ -397,7 +399,7 @@ gtag('config', 'G-V3ES329JR0');
           <p><b>1</b>働き方</p>
           <div class="seg" data-k="type">
             <button type="button" data-v="part" aria-pressed="true">パート<small>時給1,141円〜</small></button>
-            <button type="button" data-v="full" aria-pressed="false">正職員<small>月給179,704円〜</small></button>
+            <button type="button" data-v="full" aria-pressed="false">正職員<small>月給188,979円〜</small></button>
           </div>
         </div>
         <div class="q only-part">
@@ -418,14 +420,7 @@ gtag('config', 'G-V3ES329JR0');
           </div>
         </div>
         <div class="q only-full">
-          <p><b>2</b>資格は？</p>
-          <div class="seg" data-k="qual">
-            <button type="button" data-v="none" aria-pressed="true">なし・研修修了<small>月給179,704円〜</small></button>
-            <button type="button" data-v="kf" aria-pressed="false">介護福祉士<small>月給189,704円〜</small></button>
-          </div>
-        </div>
-        <div class="q only-full">
-          <p><b>3</b>夜勤は月に何回？</p>
+          <p><b>2</b>夜勤は月に何回？</p>
           <div class="seg" data-k="night">
             <button type="button" data-v="0" aria-pressed="false">0回</button>
             <button type="button" data-v="2" aria-pressed="false">2回</button>
@@ -434,7 +429,7 @@ gtag('config', 'G-V3ES329JR0');
           </div>
         </div>
         <div class="q">
-          <p><b>4</b>お子さまは？</p>
+          <p><b><span class="only-part-i">4</span><span class="only-full-i">3</span></b>お子さまは？</p>
           <div class="seg" data-k="kid">
             <button type="button" data-v="no" aria-pressed="true">とくになし</button>
             <button type="button" data-v="hoiku" aria-pressed="false">預けたい</button>
@@ -555,7 +550,7 @@ gtag('config', 'G-V3ES329JR0');
     <h2 class="h2 rv">募集要項</h2>
     <div class="tabs" role="tablist">
       <button type="button" role="tab" aria-selected="true" aria-controls="jobP" id="tabP">パート・アルバイト<small>時給1,141円〜</small></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="jobF" id="tabF">正職員<small>月給179,704円〜</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="jobF" id="tabF">正職員<small>月給188,979円〜</small></button>
     </div>
     <div class="job on" id="jobP" role="tabpanel" aria-labelledby="tabP">
       <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
@@ -567,7 +562,7 @@ gtag('config', 'G-V3ES329JR0');
     </div>
     <div class="job" id="jobF" role="tabpanel" aria-labelledby="tabF">
       <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
-      <dl><dt>給与</dt><dd><span class="big">月給179,704〜<br>213,000円</span><small>無資格の方：179,704〜192,000円／介護福祉士：189,704〜213,000円／夜勤手当 1回5,500円</small></dd></dl>
+      <dl><dt>給与</dt><dd><span class="big">月給188,979円〜</span><small>夜勤手当 1回5,500円</small></dd></dl>
       <dl><dt>賞与など</dt><dd>賞与年1回／昇給あり／退職金あり（勤続10年以上）</dd></dl>
       <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<br>夜勤 17:30〜翌9:30<small>休憩60分・残業は月平均1時間</small></dd></dl>
       <dl><dt>休日</dt><dd>月8〜9日（シフト制）・年間休日100日／有給休暇</dd></dl>
@@ -692,7 +687,7 @@ gtag('config', 'G-V3ES329JR0');
   fill('fr1',A);fill('fr2',B);
 
   /* simulator */
-  var sim=document.getElementById('sim'),st={type:'part',days:'3',slot:'8:00〜16:30',qual:'none',night:'4',kid:'no'};
+  var sim=document.getElementById('sim'),st={type:'part',days:'3',slot:'8:00〜16:30',night:'4',kid:'no'};
   var fmt=function(n){return n.toLocaleString('ja-JP');};
   var r100=function(n){return Math.round(n/100)*100;};
   var KID={no:'',hoiku:'当社運営の保育所に、給食費・教材費のみで入園できます。病児・病後児保育もあります。',tsure:'未就園のお子さまと一緒に出勤できます。見学のときに、勤務日や時間とあわせてご相談ください。'};
@@ -703,9 +698,9 @@ gtag('config', 'G-V3ES329JR0');
       plan='パート・週'+d+'日・'+st.slot;yen=lo;range='時給の幅で計算すると 約'+fmt(lo)+'〜'+fmt(hi)+'円';
       note='※目安です。時給1,141〜1,295円 × 実働7.5時間 × 日数 × 月4.3週で計算。通勤手当などは含みません。実際の金額は、勤務日数や経験によって変わります。';
     }else{
-      var base=st.qual==='kf'?189704:179704,top=st.qual==='kf'?213000:192000,n=+st.night,na=5500*n;
-      plan='正職員・'+(st.qual==='kf'?'介護福祉士':'資格なし')+'・夜勤 月'+n+'回';yen=base+na;
-      range='月給 '+fmt(base)+'〜'+fmt(top)+'円 ＋ 夜勤手当 '+fmt(na)+'円';
+      var base=188979,n=+st.night,na=5500*n;
+      plan='正職員・夜勤 月'+n+'回';yen=base+na;
+      range='月給 '+fmt(base)+'円〜 ＋ 夜勤手当 '+fmt(na)+'円';
       note='※目安です。月給に夜勤手当（1回5,500円）を足した額で、通勤手当・家族手当などは含みません。賞与は年1回です。夜勤の回数はシフトで決まります。';
     }
     document.getElementById('sPlan').textContent=plan;
