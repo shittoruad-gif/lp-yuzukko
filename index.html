@@ -72,6 +72,8 @@ a{color:inherit}
 .cta:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--leaf-d)}
 .cta small{display:block;font-weight:700;font-size:11.5px;opacity:.9;line-height:1.3}
 .cta .arw{width:30px;height:30px;border-radius:50%;background:var(--yuzu);color:var(--ink);display:grid;place-items:center;font-size:16px;flex:none}
+.to-recruit{display:flex;align-items:center;justify-content:center;margin-top:18px;max-width:440px;min-height:48px;border:3px solid var(--ink);border-radius:99px;background:#fff;color:var(--ink);font-weight:900;font-size:16px;text-decoration:none}
+#recruit{scroll-margin-top:64px}
 .cta-note{font-size:12.5px;font-weight:700;margin-top:10px}
 
 .hero-art{position:relative;height:min(108vw,520px);margin:0 -6px}
@@ -367,6 +369,7 @@ gtag('config', 'G-V3ES329JR0');
         <li>未経験・無資格OK</li><li>パートは週2日〜</li><li>子連れ出勤OK</li><li>車通勤OK</li>
       </ul>
       <a class="cta js-form" href="#" data-pos="hero"><span>まずは見学・相談する<small>入力は1分ほど・応募はそのあとで決められます</small></span><span class="arw">→</span></a>
+      <a class="to-recruit" href="#recruit" data-pos="hero-recruit">募集要項を見る</a>
     </div>
     <div class="hero-art" aria-hidden="true">
       <div class="fruit s2"><img src="images/real/g_yuzu.jpg" alt=""></div>
@@ -387,6 +390,36 @@ gtag('config', 'G-V3ES329JR0');
 </div></div></div>
 
 <!-- ===== SIMULATOR ===== -->
+<section class="recruit pad" id="recruit">
+  <div class="wrap">
+    <span class="eyebrow">RECRUIT</span>
+    <h2 class="h2 rv">募集要項</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-controls="jobP" id="tabP">パート・アルバイト<small>時給1,141円〜</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="jobF" id="tabF">正職員<small>月給188,979円〜</small></button>
+    </div>
+    <div class="job on" id="jobP" role="tabpanel" aria-labelledby="tabP">
+      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
+      <dl><dt>給与</dt><dd><span class="big">時給1,141〜1,295円</span><small>昇給あり</small></dd></dl>
+      <dl><dt>勤務日</dt><dd>週2日〜週5日（シフト制）<small>土・日・祝に出勤できる方は大歓迎</small></dd></dl>
+      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<small>休憩60分・実働7.5時間</small></dd></dl>
+      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
+      <dl><dt>待遇</dt><dd>通勤手当（上限 月20,000円）／正職員登用あり／保育所の利用／社会保険は勤務日数に応じて加入</dd></dl>
+    </div>
+    <div class="job" id="jobF" role="tabpanel" aria-labelledby="tabF">
+      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
+      <dl><dt>給与</dt><dd><span class="big">月給188,979円〜</span><small>夜勤手当 1回5,500円</small></dd></dl>
+      <dl><dt>賞与など</dt><dd>賞与年1回／昇給あり／退職金あり（勤続10年以上）</dd></dl>
+      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<br>夜勤 17:30〜翌9:30<small>休憩60分・残業は月平均1時間</small></dd></dl>
+      <dl><dt>休日</dt><dd>月8〜9日（シフト制）・年間休日100日／有給休暇</dd></dl>
+      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
+      <dl><dt>待遇</dt><dd>社会保険完備／家族手当／通勤手当（上限 月20,000円）／保育所の利用／定年65歳（再雇用は70歳まで）／試用期間3か月（条件は同じ）／屋内禁煙</dd></dl>
+    </div>
+    <p class="also" style="max-width:760px;margin-left:auto;margin-right:auto">同じ建物の「ゆずっこホームむかい島」（小規模多機能型居宅介護）でも募集しています。見学・相談のときに、あわせてお聞きください。</p>
+    <a class="cta js-form" href="#" data-pos="recruit" style="margin:26px auto 0"><span>この条件で見学・相談する<small>入力は1分ほど・応募はそのあとで決められます</small></span><span class="arw">→</span></a>
+  </div>
+</section>
+
 <section class="sim pad" id="sim" data-type="part">
   <div class="wrap">
     <span class="eyebrow">SIMULATION</span>
@@ -544,34 +577,6 @@ gtag('config', 'G-V3ES329JR0');
 </section>
 
 <!-- ===== RECRUIT ===== -->
-<section class="recruit pad" id="recruit">
-  <div class="wrap">
-    <span class="eyebrow">RECRUIT</span>
-    <h2 class="h2 rv">募集要項</h2>
-    <div class="tabs" role="tablist">
-      <button type="button" role="tab" aria-selected="true" aria-controls="jobP" id="tabP">パート・アルバイト<small>時給1,141円〜</small></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="jobF" id="tabF">正職員<small>月給188,979円〜</small></button>
-    </div>
-    <div class="job on" id="jobP" role="tabpanel" aria-labelledby="tabP">
-      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
-      <dl><dt>給与</dt><dd><span class="big">時給1,141〜1,295円</span><small>昇給あり</small></dd></dl>
-      <dl><dt>勤務日</dt><dd>週2日〜週5日（シフト制）<small>土・日・祝に出勤できる方は大歓迎</small></dd></dl>
-      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<small>休憩60分・実働7.5時間</small></dd></dl>
-      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
-      <dl><dt>待遇</dt><dd>通勤手当（上限 月20,000円）／正職員登用あり／保育所の利用／社会保険は勤務日数に応じて加入</dd></dl>
-    </div>
-    <div class="job" id="jobF" role="tabpanel" aria-labelledby="tabF">
-      <dl><dt>職種</dt><dd>介護スタッフ（グループホームゆずっこ向島）</dd></dl>
-      <dl><dt>給与</dt><dd><span class="big">月給188,979円〜</span><small>夜勤手当 1回5,500円</small></dd></dl>
-      <dl><dt>賞与など</dt><dd>賞与年1回／昇給あり／退職金あり（勤続10年以上）</dd></dl>
-      <dl><dt>勤務時間</dt><dd>8:00〜16:30<br>9:00〜17:30<br>11:30〜20:00<br>夜勤 17:30〜翌9:30<small>休憩60分・残業は月平均1時間</small></dd></dl>
-      <dl><dt>休日</dt><dd>月8〜9日（シフト制）・年間休日100日／有給休暇</dd></dl>
-      <dl><dt>資格</dt><dd><b>不問</b>（無資格・未経験OK）</dd></dl>
-      <dl><dt>待遇</dt><dd>社会保険完備／家族手当／通勤手当（上限 月20,000円）／保育所の利用／定年65歳（再雇用は70歳まで）／試用期間3か月（条件は同じ）／屋内禁煙</dd></dl>
-    </div>
-    <p class="also" style="max-width:760px;margin-left:auto;margin-right:auto">同じ建物の「ゆずっこホームむかい島」（小規模多機能型居宅介護）でも募集しています。見学・相談のときに、あわせてお聞きください。</p>
-  </div>
-</section>
 
 <!-- ===== SHIORI ===== -->
 <section class="shiori pad" id="visit">
